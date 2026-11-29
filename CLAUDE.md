@@ -15,12 +15,13 @@ Sibling project: `Bluff-Workshop/guitar-trainer`. Reuse its proven patterns (db 
 ## Current state
 - Knowledge base, catalog (39 lessons) and song facts: first draft.
 - M0 test page (`m0/index.html`): built, not yet run on the phone or kit.
-- Lesson text (`drum-kb/content/`): not written.
-- **M1** (first cut): `web/` app shell with Today / Path / Songs / Tools / Progress / Settings, bottom nav under 600 px and a rail above, lesson detail beside the Path when unfolded, catalog loader, installable offline service worker, light/dark theme. Lesson text, audio, MIDI and progress are not built. Not yet installed on the phone.
-- **Next:** M2.
+- **M1:** app shell, catalog loader, offline service worker, themes, foldable layout.
+- **M2:** audio engine (click, gap click, drum synth, pad onset worklet), MIDI engine with learned pad map, calibration. Tried only with a simulated kit.
+- **M3:** lesson text for all 39 lessons, grids, sticking, playback, quizzes, progress rules and on-device storage.
+- **Next:** M4.
 
 ## Build and test
-`cd web && npm ci && npm test && npm run typecheck && npm run build`, then `npm run test:e2e` (Python Playwright; not run in CI). A push to `main` deploys `web/dist` to Pages; the M0 page stays at `/m0/`.
+`cd web && npm ci && npm test && npm run typecheck && npm run build`, then `npm run test:e2e` (every `web/test/*_e2e.py`, Python Playwright; not run in CI). A push to `main` deploys `web/dist` to Pages; the M0 page stays at `/m0/`.
 
 ## Hard rules
 - **Catalog is generated.** Edit the Python build scripts, never the JSON. A failing check is a real error: fix the data, not the check.
