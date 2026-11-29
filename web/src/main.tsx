@@ -3,8 +3,12 @@ import { App } from './app';
 import './styles.css';
 import { registerServiceWorker } from './update';
 import { initTheme } from './theme';
+import { SIM } from './env';
+import { emitHit } from './hits';
 
 initTheme();
+// Test-only (`?sim`): lets the end-to-end suites play the simulated kit and pad.
+if (SIM) (window as any).__dtHit = emitHit;
 render(<App />, document.getElementById('app')!);
 
 // Offline support + update banner (update.ts).
