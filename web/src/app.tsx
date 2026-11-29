@@ -3,6 +3,7 @@ import { loadCatalog, type Catalog } from './catalog';
 import { Path, Songs } from './ui/Screens';
 import { Today } from './ui/Today';
 import { SongView } from './ui/Song';
+import { Arcade, GameView } from './ui/Arcade';
 import { Progress } from './ui/Progress';
 import { Settings } from './ui/Settings';
 import { Tools } from './ui/Tools';
@@ -18,6 +19,7 @@ const NAV = [
   { route: 'today', label: 'Today', icon: '☀' },
   { route: 'path', label: 'Path', icon: '🧭' },
   { route: 'songs', label: 'Songs', icon: '♪' },
+  { route: 'arcade', label: 'Arcade', icon: '🎮' },
   { route: 'tools', label: 'Tools', icon: '🎚' },
   { route: 'progress', label: 'Progress', icon: '📈', railOnly: true },
   { route: 'settings', label: 'Settings', icon: '⚙', railOnly: true },
@@ -61,6 +63,10 @@ export function App() {
     body = song ? <SongView key={song.id} cat={cat} song={song} /> : <Songs cat={cat} />;
   }
   else if (active === 'tools') body = <Tools cat={cat} />;
+  else if (active === 'arcade') {
+    const game = cat.games.find(g => g.id === decodeURIComponent(arg || ''));
+    body = game ? <GameView key={game.id} cat={cat} game={game} /> : <Arcade cat={cat} />;
+  }
   else if (active === 'progress') body = <Progress cat={cat} />;
   else if (active === 'settings') body = <Settings />;
   else body = <Today cat={cat} />;
