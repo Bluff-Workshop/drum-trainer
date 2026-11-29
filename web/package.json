@@ -9,7 +9,7 @@
     "build": "npm run catalog && tsc --noEmit && vite build && node scripts/postbuild.mjs",
     "test": "npm run catalog && vitest run",
     "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.test.json",
-    "test:e2e": "python3 test/m1_e2e.py"
+    "test:e2e": "python3 scripts/e2e.py"
   },
   "dependencies": {
     "preact": "^11.2.0"

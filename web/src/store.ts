@@ -32,3 +32,14 @@ export function useSelect<T extends object, R>(s: Store<T>, selector: (v: T) => 
   return value;
 }
 
+
+/** Small persisted settings in localStorage (keys must start with dt_). */
+export function persisted<T>(key: string, fallback: T): { get(): T; set(v: T): void } {
+  return {
+    get() { try { const r = localStorage.getItem(key); return r === null ? fallback : JSON.parse(r); } catch { return fallback; } },
+    set(v: T) { try { localStorage.setItem(key, JSON.stringify(v)); } catch { /* storage unavailable */ } },
+  };
+}
+/** Did the last save reach the phone's storage? Shown to the user, never silent. */
+export const saveStatus = new Store<{ error: string }>({ error: '' });
+export const saveFailed = (e: unknown) => saveStatus.set({ error: `Couldn't save to this phone (${(e as Error)?.message || 'storage unavailable'}). Check that you're not in Incognito and that there is free space, then reload.` });

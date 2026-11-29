@@ -1,6 +1,9 @@
 import { useEffect, useState } from 'preact/hooks';
 import { loadCatalog, type Catalog } from './catalog';
-import { Today, Path, Songs, Tools, Progress, Settings } from './ui/Screens';
+import { Today, Path, Songs, Progress, Settings } from './ui/Screens';
+import { Tools } from './ui/Tools';
+import { setVoices } from './midi/midi';
+import { saveStatus } from './store';
 import { useStore } from './store';
 import { update, applyUpdate } from './update';
 
@@ -35,7 +38,8 @@ export function App() {
   const [err, setErr] = useState('');
   const hash = useHash();
   const upd = useStore(update);
-  useEffect(() => { loadCatalog().then(setCat).catch(e => setErr(String(e))); }, []);
+  const save = useStore(saveStatus);
+  useEffect(() => { loadCatalog().then(c => { setVoices(c.voices); setCat(c); }).catch(e => setErr(String(e))); }, []);
   const [, route = 'today', arg] = hash.split('/');
   const active = route === 'lesson' ? 'path' : NAV.some(n => n.route === route) ? route : 'today';
   let body;
@@ -43,7 +47,7 @@ export function App() {
   else if (!cat) body = <div class="page"><p class="muted">Loading…</p></div>;
   else if (active === 'path') body = <Path cat={cat} selected={route === 'lesson' ? decodeURIComponent(arg || '') : undefined} />;
   else if (active === 'songs') body = <Songs cat={cat} />;
-  else if (active === 'tools') body = <Tools />;
+  else if (active === 'tools') body = <Tools cat={cat} />;
   else if (active === 'progress') body = <Progress />;
   else if (active === 'settings') body = <Settings />;
   else body = <Today cat={cat} />;
@@ -59,6 +63,7 @@ export function App() {
           {HEAD.map(n => <a {...link(n)} class={'headbtn' + (active === n.route ? ' on' : '')} aria-label={n.label} title={n.label}>{n.icon}</a>)}
         </header>
         {upd.ready ? <div class="updatebanner">✨ Update ready <button class="primary" onClick={applyUpdate}>Reload now</button></div> : null}
+        {save.error ? <div class="updatebanner error">⚠ {save.error}</div> : null}
         {body}
       </main>
     </div>

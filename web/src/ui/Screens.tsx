@@ -76,16 +76,6 @@ export function Songs({ cat }: { cat: Catalog }) {
   );
 }
 
-export function Tools() {
-  return (
-    <div class="page">
-      <h1>Tools</h1>
-      <div class="card"><p>The metronome, pad mapping and calibration arrive in M2.</p></div>
-      <div class="card"><h2>Kit and pad test</h2><p><a href="./m0/">Open the test page</a> <span class="muted">(needs a connection)</span></p></div>
-    </div>
-  );
-}
-
 export function Progress() {
   return <div class="page"><h1>Progress</h1><div class="card"><p>Nothing to show yet. Progress tracking starts in M3.</p></div></div>;
 }
