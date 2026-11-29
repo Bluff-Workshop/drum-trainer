@@ -1,6 +1,6 @@
 # Drum Trainer (personal web app)
 
-Installable web app for worship drumming. One player who already plays in a church band and wants to fill gaps. Practices on an **electronic kit (USB MIDI)** and a **practice pad (phone mic)**. Single user, offline, no backend. Target device: **OnePlus Open** (foldable) in Chrome, added to the home screen. Hosted on GitHub Pages at `bluff-workshop.github.io/drum-trainer/`.
+Installable web app for worship drumming. One player who already plays in a church band and wants to fill gaps. Practices on an **electronic kit (Alesis Strike Pro, USB MIDI)** and a **practice pad (phone mic)**. Single user, offline, no backend. Target device: **OnePlus Open** (foldable) in Chrome, added to the home screen. Hosted on GitHub Pages at `bluff-workshop.github.io/drum-trainer/`.
 
 Sibling project: `Bluff-Workshop/guitar-trainer`. Reuse its proven patterns (db wrapper, progress rules, service worker, foldable layouts, theme) by porting code, not by sharing storage.
 
