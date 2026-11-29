@@ -103,11 +103,16 @@ function draw() {
 }
 export function startMetronome() {
   stopMetronome(); const c = audioContext();
-  nextT = c.currentTime + 0.08; tick = 0; seen.length = 0;
+  nextT = c.currentTime + 0.08; metroSince = c.currentTime; tick = 0; seen.length = 0;
   metro.set({ running: true }); pumpMetro(); timer = window.setInterval(pumpMetro, 25); raf = requestAnimationFrame(draw);
   keepAwake('metro', true);
 }
+let metroSince = 0;
+/** Called with the length of each metronome session, so practice time can be counted. */
+export let onMetroStop: (seconds: number) => void = () => {};
+export function setMetroStopHook(f: (seconds: number) => void) { onMetroStop = f; }
 export function stopMetronome() {
+  if (metro.get().running && ctx) { const s = ctx.currentTime - metroSince; if (s >= 30) onMetroStop(s); }
   if (timer !== null) clearInterval(timer); timer = null; cancelAnimationFrame(raf); seen.length = 0;
   if (metro.get().running) metro.set({ running: false, beat: -1, bar: 0, muted: false });
   keepAwake('metro', false);
@@ -115,8 +120,9 @@ export function stopMetronome() {
 export function setMetro(p: Partial<Pick<MetroState, 'bpm' | 'meter' | 'sub' | 'gap'>>) {
   if (p.bpm !== undefined) p = { ...p, bpm: Math.max(30, Math.min(250, Math.round(p.bpm))) };
   const restart = metro.get().running && ('meter' in p || 'sub' in p || 'gap' in p);
+  const since = metroSince;
   metro.set(p); const s = metro.get(); saved.set({ bpm: s.bpm, meter: s.meter, sub: s.sub });
-  if (restart) startMetronome();
+  if (restart) { metro.set({ running: false }); startMetronome(); metroSince = since; }
 }
 let taps: number[] = [];
 export function tapTempo(): number | null {

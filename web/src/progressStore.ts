@@ -56,5 +56,19 @@ export async function recordAttempt(lesson: Lesson, r: AttemptResult, metrics: R
   const p = progress.get();
   progress.set({ lp: { ...p.lp, [lesson.id]: out.lp }, attempted: { ...p.attempted, [lesson.id]: true }, ...(next ? { ladders: { ...p.ladders, [lesson.id]: next } } : {}) });
   if (r.met) noted.set({ day, ids: [...new Set([...doneToday(), lesson.id])] });
+  void addActive(0);
   return out.event;
+}
+
+/** Count practice time for today (zero still marks the day as practiced). */
+export async function addActive(seconds: number): Promise<void> {
+  const day = dayOf();
+  try {
+    const total = await db.transact(['practice_day'], async t => {
+      const s = t.objectStore('practice_day'), prev = await db.request<{ active_s: number } | undefined>(s.get(day));
+      const active_s = (prev?.active_s ?? 0) + Math.round(seconds);
+      s.put({ day, active_s }); return active_s;
+    });
+    progress.set({ days: { ...progress.get().days, [day]: total } });
+  } catch (e) { saveFailed(e); }
 }
