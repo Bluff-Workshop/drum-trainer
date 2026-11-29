@@ -26,7 +26,8 @@ export function Metronome() {
   return (
     <div class="card metro">
       <h2>Metronome</h2>
-      <div class="beats">{Array.from({ length: beatsPerBar(m.meter) }, (_, i) => <i class={'light' + (m.running && m.beat === i ? ' on' : '') + (i === 0 ? ' acc' : '')} />)}</div>
+      <div class="beats">{Array.from({ length: beatsPerBar(m.meter) }, (_, i) => <button class={'light' + (m.running && m.beat === i ? ' on' : '') + (m.accents.includes(i) ? ' acc' : '')} aria-label={`Accent beat ${i + 1}`} aria-pressed={m.accents.includes(i)} onClick={() => setMetro({ accents: m.accents.includes(i) ? m.accents.filter(x => x !== i) : [...m.accents, i] })} />)}</div>
+      <p class="center muted">Tap a light to accent that beat.</p>
       {m.running && m.gap ? <p class="center">{m.muted ? 'Silent bar: keep counting' : 'Click on'}</p> : null}
       <Stepper label="BPM" value={m.bpm} onChange={bpm => setMetro({ bpm })} />
       <div class="row center">

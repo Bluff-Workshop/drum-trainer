@@ -37,7 +37,7 @@ export function lessonRun(cat: Catalog, lesson: Lesson): Material | null {
   }
   if (a.grooves?.length) {
     const p = gradedPattern(cat, a.grooves);
-    return { notes: patternNotes(p, c.bars), meter: p.meter, bars: c.bars, slot: slotBeats(p.meter, p.subdivision), gap: null, grid: p, says: `Graded on: ${p.name}.${c.type === 'dynamics' ? ' Ghosts and accents are graded; keep the rest steady.' : ''}` };
+    return { notes: patternNotes(p, c.bars), meter: p.meter, bars: c.bars, slot: slotBeats(p.meter, p.subdivision), gap: null, grid: p, says: `Graded on: ${p.name}.${c.type === 'dynamics' ? ' Only the parts with ghosts or accents are graded.' : ''}` };
   }
   if (a.fills?.length) {
     const f = cat.fills.find(x => x.id === a.fills![0])!, slot = slotBeats(f.meter, f.subdivision);

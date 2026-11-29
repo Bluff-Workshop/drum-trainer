@@ -81,6 +81,8 @@ Markdown in `content/{lesson}.md` with one token per line: `{{groove:ID}}`, `{{f
 If MIDI isn't listed, check the cable, the module's USB mode and its driver setting before changing the design.
 
 ## 10. Milestones
+Status: M1–M8 and G1–G2 are built and tested in headless Chrome with a simulated kit, pad and screen tap. M0 is still open, so nothing is proven on hardware. Also unproven: Bluetooth detection (Android Chrome may not name audio outputs), hi-hat pedal position (CC 4 is ignored) and the tabletop layout.
+
 | # | Milestone | Done when |
 |---|---|---|
 | M0 | Feasibility page | §9 filled from the real phone and kit |

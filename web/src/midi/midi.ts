@@ -56,7 +56,7 @@ export async function connectMidi(): Promise<boolean> {
       else midi.set({ status: 'error', error: 'No kit found. Plug in the USB cable and switch the module on.' });
     };
     access.onstatechange = wire; wire();
-    return [...access.inputs.values()].length > 0;
+    return midi.get().status === 'on';
   } catch (e) { midi.set({ status: 'error', error: `MIDI was blocked (${(e as Error).message}).` }); return false; }
 }
 export { onMessage as simMessage };

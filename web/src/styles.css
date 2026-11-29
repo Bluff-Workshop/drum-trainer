@@ -114,3 +114,4 @@ ul.levels { list-style:none; padding:0; } ul.levels li { display:flex; justify-c
 .meter i { position:absolute; top:2px; width:20px; height:20px; margin-left:-10px; border-radius:50%; background:var(--accent); } .meter small { position:absolute; bottom:0; color:var(--muted); } .meter small:first-of-type { left:0; } .meter small:last-of-type { right:0; }
 .tappad { width:100%; height:130px; font-size:24px; touch-action:none; user-select:none; margin-bottom:10px; }
 button:disabled { opacity:.4; cursor:default; } button.wide { text-align:center; }
+.metro .beats .light { padding:0; border:0; min-height:0; width:34px; height:34px; }
