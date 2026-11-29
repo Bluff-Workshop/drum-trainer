@@ -19,7 +19,8 @@ Sibling project: `Bluff-Workshop/guitar-trainer`. Reuse its proven patterns (db 
 - **M2:** audio engine (click, gap click, drum synth, pad onset worklet), MIDI engine with learned pad map, calibration. Tried only with a simulated kit.
 - **M3:** lesson text for all 39 lessons, grids, sticking, playback, quizzes, progress rules and on-device storage.
 - **M4, M6, M7:** attempt runner, tempo ladder, timing, groove, dynamics and gap-click graders; groove player. Verified with synthetic and simulated hits only.
-- **Next:** M5.
+- **M5, M8:** Today queue with 10 / 20 / pad-only routines, reviews, song of the week, Progress, backup and restore, song views with an editable form and a cued play-along click. Section energy and grooves are generic suggestions.
+- **Next:** G1.
 
 ## Build and test
 `cd web && npm ci && npm test && npm run typecheck && npm run build`, then `npm run test:e2e` (every `web/test/*_e2e.py`, Python Playwright; not run in CI). A push to `main` deploys `web/dist` to Pages; the M0 page stays at `/m0/`.

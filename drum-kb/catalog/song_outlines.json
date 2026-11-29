@@ -8,16 +8,23 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Intro"
+    "name": "Intro",
+    "energy": 2
    },
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    },
    {
-    "name": "Bridge"
+    "name": "Bridge",
+    "energy": 5,
+    "groove": "GR_tom_groove"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/7117726",
@@ -38,13 +45,18 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Intro/Verse"
+    "name": "Intro/Verse",
+    "energy": 2
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    },
    {
-    "name": "Bridge"
+    "name": "Bridge",
+    "energy": 5,
+    "groove": "GR_tom_groove"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/7070345",
@@ -65,13 +77,19 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    },
    {
-    "name": "Instrumental"
+    "name": "Instrumental",
+    "energy": 5,
+    "groove": "GR_eighth_rock"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/7068424",
@@ -92,13 +110,18 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Intro"
+    "name": "Intro",
+    "energy": 2
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    },
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/6016351",
@@ -119,16 +142,23 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Intro"
+    "name": "Intro",
+    "energy": 2
    },
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Pre-Chorus"
+    "name": "Pre-Chorus",
+    "energy": 5,
+    "groove": "GR_eighth_rock"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/7201044",
@@ -149,19 +179,28 @@
   "meter": "6/8",
   "sections": [
    {
-    "name": "Intro"
+    "name": "Intro",
+    "energy": 2
    },
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_six_eight"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_six_eight"
    },
    {
-    "name": "Channel"
+    "name": "Channel",
+    "energy": 5,
+    "groove": "GR_six_eight"
    },
    {
-    "name": "Channel 2"
+    "name": "Channel 2",
+    "energy": 5,
+    "groove": "GR_six_eight"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/7158417",
@@ -182,13 +221,19 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    },
    {
-    "name": "Instrumental"
+    "name": "Instrumental",
+    "energy": 5,
+    "groove": "GR_eighth_rock"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/6158927",
@@ -209,13 +254,18 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Intro"
+    "name": "Intro",
+    "energy": 2
    },
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/7106807",
@@ -236,7 +286,9 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Verse/Chorus loop"
+    "name": "Verse/Chorus loop",
+    "energy": 5,
+    "groove": "GR_eighth_rock"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/7115744",
@@ -257,16 +309,23 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Intro"
+    "name": "Intro",
+    "energy": 2
    },
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    },
    {
-    "name": "Verse 3"
+    "name": "Verse 3",
+    "energy": 4,
+    "groove": "GR_floor_build"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/7127647",
@@ -287,13 +346,18 @@
   "meter": "6/8",
   "sections": [
    {
-    "name": "Intro"
+    "name": "Intro",
+    "energy": 2
    },
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_six_eight"
    },
    {
-    "name": "Bridge"
+    "name": "Bridge",
+    "energy": 5,
+    "groove": "GR_six_eight"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/7188203",
@@ -314,10 +378,14 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Bridge"
+    "name": "Bridge",
+    "energy": 5,
+    "groove": "GR_tom_groove"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/7119315",
@@ -338,13 +406,19 @@
   "meter": "6/8",
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_six_eight"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_six_eight"
    },
    {
-    "name": "Bridge"
+    "name": "Bridge",
+    "energy": 5,
+    "groove": "GR_six_eight"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/6460220",
@@ -365,13 +439,19 @@
   "meter": "6/8",
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_six_eight"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_six_eight"
    },
    {
-    "name": "Bridge"
+    "name": "Bridge",
+    "energy": 5,
+    "groove": "GR_six_eight"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/7102401",
@@ -392,10 +472,13 @@
   "meter": "3/4",
   "sections": [
    {
-    "name": "Intro"
+    "name": "Intro",
+    "energy": 2
    },
    {
-    "name": "Verse (each half)"
+    "name": "Verse (each half)",
+    "energy": 4,
+    "groove": "GR_three_four"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/3350395",
@@ -416,13 +499,18 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Intro"
+    "name": "Intro",
+    "energy": 2
    },
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/7241154",
@@ -443,10 +531,14 @@
   "meter": "6/8",
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_six_eight"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_six_eight"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/7051511",
@@ -467,7 +559,9 @@
   "meter": "6/8",
   "sections": [
    {
-    "name": "Verse/Chorus loop"
+    "name": "Verse/Chorus loop",
+    "energy": 5,
+    "groove": "GR_six_eight"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/7089641",
@@ -488,16 +582,24 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Pre-Chorus"
+    "name": "Pre-Chorus",
+    "energy": 5,
+    "groove": "GR_eighth_rock"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    },
    {
-    "name": "Bridge"
+    "name": "Bridge",
+    "energy": 5,
+    "groove": "GR_tom_groove"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/3798438",
@@ -518,10 +620,14 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Chorus (end)"
+    "name": "Chorus (end)",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/7081388",
@@ -542,16 +648,24 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Pre-Chorus"
+    "name": "Pre-Chorus",
+    "energy": 5,
+    "groove": "GR_eighth_rock"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    },
    {
-    "name": "Bridge"
+    "name": "Bridge",
+    "energy": 5,
+    "groove": "GR_tom_groove"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/4158039",
@@ -572,13 +686,19 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    },
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Bridge"
+    "name": "Bridge",
+    "energy": 5,
+    "groove": "GR_tom_groove"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/5806878",
@@ -599,13 +719,18 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Intro"
+    "name": "Intro",
+    "energy": 2
    },
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    }
   ],
   "songselect": null,
@@ -626,13 +751,18 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Intro"
+    "name": "Intro",
+    "energy": 2
    },
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    }
   ],
   "songselect": null,
@@ -653,10 +783,14 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    }
   ],
   "songselect": null,
@@ -677,13 +811,19 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Pre-Chorus"
+    "name": "Pre-Chorus",
+    "energy": 5,
+    "groove": "GR_eighth_rock"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    }
   ],
   "songselect": null,
@@ -704,13 +844,19 @@
   "meter": "6/8",
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_six_eight"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_six_eight"
    },
    {
-    "name": "Bridge"
+    "name": "Bridge",
+    "energy": 5,
+    "groove": "GR_six_eight"
    }
   ],
   "songselect": null,
@@ -731,13 +877,18 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Intro"
+    "name": "Intro",
+    "energy": 2
    },
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    }
   ],
   "songselect": null,
@@ -758,10 +909,14 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/6333821",
@@ -781,10 +936,14 @@
   "meter": null,
   "sections": [
    {
-    "name": "Verse (A)"
+    "name": "Verse (A)",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Verse (B)"
+    "name": "Verse (B)",
+    "energy": 4,
+    "groove": "GR_floor_build"
    }
   ],
   "songselect": null,
@@ -805,13 +964,18 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Intro"
+    "name": "Intro",
+    "energy": 2
    },
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/7037787",
@@ -831,13 +995,19 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Pre-Chorus"
+    "name": "Pre-Chorus",
+    "energy": 5,
+    "groove": "GR_eighth_rock"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/4662491",
@@ -858,13 +1028,19 @@
   "meter": null,
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    },
    {
-    "name": "Bridge"
+    "name": "Bridge",
+    "energy": 5,
+    "groove": "GR_tom_groove"
    }
   ],
   "songselect": null,
@@ -884,10 +1060,14 @@
   "meter": null,
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/2543402",
@@ -907,7 +1087,9 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Refrain (end)"
+    "name": "Refrain (end)",
+    "energy": 7,
+    "groove": "GR_ride_chorus"
    }
   ],
   "songselect": null,
@@ -927,16 +1109,23 @@
   "meter": "6/8",
   "sections": [
    {
-    "name": "Intro"
+    "name": "Intro",
+    "energy": 2
    },
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_six_eight"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_six_eight"
    },
    {
-    "name": "Bridge"
+    "name": "Bridge",
+    "energy": 5,
+    "groove": "GR_six_eight"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/7138219",
@@ -957,13 +1146,19 @@
   "meter": null,
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    },
    {
-    "name": "Bridge"
+    "name": "Bridge",
+    "energy": 5,
+    "groove": "GR_tom_groove"
    }
   ],
   "songselect": null,
@@ -983,13 +1178,19 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    },
    {
-    "name": "Bridge"
+    "name": "Bridge",
+    "energy": 5,
+    "groove": "GR_tom_groove"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/4348399",
@@ -1009,13 +1210,19 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    },
    {
-    "name": "Bridge"
+    "name": "Bridge",
+    "energy": 5,
+    "groove": "GR_tom_groove"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/4591782",
@@ -1035,13 +1242,18 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Intro/Verse"
+    "name": "Intro/Verse",
+    "energy": 2
    },
    {
-    "name": "Pre-Chorus"
+    "name": "Pre-Chorus",
+    "energy": 5,
+    "groove": "GR_eighth_rock"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/4785828",
@@ -1061,13 +1273,18 @@
   "meter": "6/8",
   "sections": [
    {
-    "name": "Intro/Verse"
+    "name": "Intro/Verse",
+    "energy": 2
    },
    {
-    "name": "Verse end"
+    "name": "Verse end",
+    "energy": 4,
+    "groove": "GR_six_eight"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_six_eight"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/7133494",
@@ -1088,10 +1305,14 @@
   "meter": null,
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    }
   ],
   "songselect": null,
@@ -1111,7 +1332,9 @@
   "meter": "3/4",
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_three_four"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/1558110",
@@ -1132,10 +1355,14 @@
   "meter": null,
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Chorus (start)"
+    "name": "Chorus (start)",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    }
   ],
   "songselect": null,
@@ -1155,10 +1382,14 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/6223577",
@@ -1178,13 +1409,19 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Pre-Chorus"
+    "name": "Pre-Chorus",
+    "energy": 5,
+    "groove": "GR_eighth_rock"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/4477026",
@@ -1204,10 +1441,14 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/3148435",
@@ -1227,10 +1468,14 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/7172456",
@@ -1250,13 +1495,19 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    },
    {
-    "name": "Bridge"
+    "name": "Bridge",
+    "energy": 5,
+    "groove": "GR_tom_groove"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/2298355",
@@ -1276,10 +1527,14 @@
   "meter": null,
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Chorus (start)"
+    "name": "Chorus (start)",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    }
   ],
   "songselect": null,
@@ -1299,10 +1554,14 @@
   "meter": null,
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    }
   ],
   "songselect": null,
@@ -1322,10 +1581,14 @@
   "meter": "4/4",
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    }
   ],
   "songselect": "https://songselect.ccli.com/songs/2430948",
@@ -1345,13 +1608,18 @@
   "meter": null,
   "sections": [
    {
-    "name": "Intro"
+    "name": "Intro",
+    "energy": 2
    },
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Chorus (start)"
+    "name": "Chorus (start)",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    }
   ],
   "songselect": null,
@@ -1371,13 +1639,19 @@
   "meter": null,
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Pre-Chorus"
+    "name": "Pre-Chorus",
+    "energy": 5,
+    "groove": "GR_eighth_rock"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    }
   ],
   "songselect": null,
@@ -1397,7 +1671,9 @@
   "meter": null,
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    }
   ],
   "songselect": null,
@@ -1417,7 +1693,9 @@
   "meter": null,
   "sections": [
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    }
   ],
   "songselect": null,
@@ -1437,13 +1715,19 @@
   "meter": null,
   "sections": [
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Pre-Chorus"
+    "name": "Pre-Chorus",
+    "energy": 5,
+    "groove": "GR_eighth_rock"
    },
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    }
   ],
   "songselect": null,
@@ -1463,10 +1747,13 @@
   "meter": null,
   "sections": [
    {
-    "name": "Intro"
+    "name": "Intro",
+    "energy": 2
    },
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    }
   ],
   "songselect": null,
@@ -1486,13 +1773,19 @@
   "meter": null,
   "sections": [
    {
-    "name": "Chorus"
+    "name": "Chorus",
+    "energy": 8,
+    "groove": "GR_ride_chorus"
    },
    {
-    "name": "Verse"
+    "name": "Verse",
+    "energy": 3,
+    "groove": "GR_floor_build"
    },
    {
-    "name": "Bridge"
+    "name": "Bridge",
+    "energy": 5,
+    "groove": "GR_tom_groove"
    }
   ],
   "songselect": null,
