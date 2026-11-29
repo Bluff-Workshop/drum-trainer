@@ -1,0 +1,86 @@
+{
+ "kick": {
+  "limb": "foot",
+  "notes": [
+   36,
+   35
+  ]
+ },
+ "snare": {
+  "limb": "hand",
+  "notes": [
+   38,
+   40
+  ]
+ },
+ "rim": {
+  "limb": "hand",
+  "notes": [
+   37
+  ]
+ },
+ "hh_closed": {
+  "limb": "hand",
+  "notes": [
+   42,
+   22
+  ]
+ },
+ "hh_open": {
+  "limb": "hand",
+  "notes": [
+   46,
+   26
+  ]
+ },
+ "hh_pedal": {
+  "limb": "foot",
+  "notes": [
+   44
+  ]
+ },
+ "tom_high": {
+  "limb": "hand",
+  "notes": [
+   48,
+   50
+  ]
+ },
+ "tom_mid": {
+  "limb": "hand",
+  "notes": [
+   45,
+   47
+  ]
+ },
+ "tom_floor": {
+  "limb": "hand",
+  "notes": [
+   43,
+   58,
+   41
+  ]
+ },
+ "crash": {
+  "limb": "hand",
+  "notes": [
+   49,
+   55,
+   57,
+   52
+  ]
+ },
+ "ride": {
+  "limb": "hand",
+  "notes": [
+   51,
+   59
+  ]
+ },
+ "ride_bell": {
+  "limb": "hand",
+  "notes": [
+   53
+  ]
+ }
+}

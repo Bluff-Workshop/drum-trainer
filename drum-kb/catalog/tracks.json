@@ -1,0 +1,32 @@
+[
+ {
+  "id": "F",
+  "name": "Setup & Reading",
+  "order": 1
+ },
+ {
+  "id": "T",
+  "name": "Time",
+  "order": 2
+ },
+ {
+  "id": "R",
+  "name": "Rudiments & Hands",
+  "order": 3
+ },
+ {
+  "id": "G",
+  "name": "Grooves",
+  "order": 4
+ },
+ {
+  "id": "D",
+  "name": "Fills & Dynamics",
+  "order": 5
+ },
+ {
+  "id": "W",
+  "name": "Worship Application",
+  "order": 6
+ }
+]

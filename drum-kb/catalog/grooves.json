@@ -1,0 +1,159 @@
+[
+ {
+  "id": "GR_quarter_rock",
+  "name": "Quarter-note hat rock beat",
+  "meter": "4/4",
+  "subdivision": 8,
+  "bars": 1,
+  "bpm": 90,
+  "lanes": {
+   "hh_closed": "x.x.x.x.",
+   "snare": "..X...X.",
+   "kick": "x...x..."
+  }
+ },
+ {
+  "id": "GR_eighth_rock",
+  "name": "Eighth-note rock beat",
+  "meter": "4/4",
+  "subdivision": 8,
+  "bars": 1,
+  "bpm": 90,
+  "lanes": {
+   "hh_closed": "xxxxxxxx",
+   "snare": "..X...X.",
+   "kick": "x...x..."
+  }
+ },
+ {
+  "id": "GR_push_kick",
+  "name": "Eighth rock with the 'and of 3' kick",
+  "meter": "4/4",
+  "subdivision": 8,
+  "bars": 1,
+  "bpm": 76,
+  "lanes": {
+   "hh_closed": "xxxxxxxx",
+   "snare": "..X...X.",
+   "kick": "x...xx.."
+  }
+ },
+ {
+  "id": "GR_four_floor",
+  "name": "Four on the floor",
+  "meter": "4/4",
+  "subdivision": 8,
+  "bars": 1,
+  "bpm": 120,
+  "lanes": {
+   "hh_closed": ".x.x.x.x",
+   "snare": "..X...X.",
+   "kick": "x.x.x.x."
+  }
+ },
+ {
+  "id": "GR_floor_build",
+  "name": "Floor tom verse pulse",
+  "meter": "4/4",
+  "subdivision": 8,
+  "bars": 1,
+  "bpm": 72,
+  "lanes": {
+   "tom_floor": "xxxxxxxx",
+   "rim": "..x...x.",
+   "kick": "x...x..."
+  }
+ },
+ {
+  "id": "GR_tom_groove",
+  "name": "Ambient tom groove",
+  "meter": "4/4",
+  "subdivision": 16,
+  "bars": 1,
+  "bpm": 72,
+  "lanes": {
+   "tom_floor": "x.x..x.xx.x..x..",
+   "tom_mid": "....x.......x.x.",
+   "kick": "x.......x......."
+  }
+ },
+ {
+  "id": "GR_ride_chorus",
+  "name": "Ride chorus",
+  "meter": "4/4",
+  "subdivision": 8,
+  "bars": 1,
+  "bpm": 76,
+  "lanes": {
+   "ride": "xxxxxxxx",
+   "snare": "..X...X.",
+   "kick": "x..xx..."
+  }
+ },
+ {
+  "id": "GR_halftime",
+  "name": "Half-time feel",
+  "meter": "4/4",
+  "subdivision": 8,
+  "bars": 1,
+  "bpm": 72,
+  "lanes": {
+   "hh_closed": "xxxxxxxx",
+   "snare": "....X...",
+   "kick": "x......x"
+  }
+ },
+ {
+  "id": "GR_sixteenth",
+  "name": "Sixteenth-note hat groove",
+  "meter": "4/4",
+  "subdivision": 16,
+  "bars": 1,
+  "bpm": 72,
+  "lanes": {
+   "hh_closed": "XxXxXxXxXxXxXxXx",
+   "snare": "....X.......X...",
+   "kick": "x.......x.x....."
+  }
+ },
+ {
+  "id": "GR_ghost",
+  "name": "Backbeat with ghost notes",
+  "meter": "4/4",
+  "subdivision": 16,
+  "bars": 1,
+  "bpm": 80,
+  "lanes": {
+   "hh_closed": "x.x.x.x.x.x.x.x.",
+   "snare": "....X..g.g..X..g",
+   "kick": "x.........x....."
+  }
+ },
+ {
+  "id": "GR_six_eight",
+  "name": "6/8 worship beat",
+  "meter": "6/8",
+  "subdivision": 8,
+  "bars": 1,
+  "bpm": 58,
+  "lanes": {
+   "hh_closed": "xxxxxx",
+   "snare": "...X..",
+   "kick": "x....."
+  },
+  "notes": "BPM counts the dotted quarter."
+ },
+ {
+  "id": "GR_three_four",
+  "name": "3/4 hymn beat",
+  "meter": "3/4",
+  "subdivision": 8,
+  "bars": 1,
+  "bpm": 90,
+  "lanes": {
+   "hh_closed": "xxxxxx",
+   "snare": "..x.x.",
+   "kick": "x....."
+  }
+ }
+]

@@ -1,0 +1,69 @@
+[
+ {
+  "id": "G_pocket",
+  "name": "In the Pocket",
+  "blurb": "Stay on the click. The meter shows early or late.",
+  "unlock_lesson": "T.01",
+  "input": [
+   "midi",
+   "mic"
+  ]
+ },
+ {
+  "id": "G_vanishing_click",
+  "name": "Vanishing Click",
+  "blurb": "The click drops out for longer each round. Land on one.",
+  "unlock_lesson": "T.04",
+  "input": [
+   "midi",
+   "mic"
+  ]
+ },
+ {
+  "id": "G_pad_echo",
+  "name": "Pad Echo",
+  "blurb": "Hear a rhythm, play it back.",
+  "unlock_lesson": "F.04",
+  "input": [
+   "midi",
+   "mic",
+   "tap"
+  ]
+ },
+ {
+  "id": "G_groove_lock",
+  "name": "Groove Lock",
+  "blurb": "Hold a groove while the scoring gets tighter.",
+  "unlock_lesson": "G.01",
+  "input": [
+   "midi"
+  ]
+ },
+ {
+  "id": "G_fill_and_land",
+  "name": "Fill and Land",
+  "blurb": "Play the fill and hit the crash on one.",
+  "unlock_lesson": "D.02",
+  "input": [
+   "midi"
+  ]
+ },
+ {
+  "id": "G_velocity",
+  "name": "Soft to Loud",
+  "blurb": "Match the dynamic curve.",
+  "unlock_lesson": "R.08",
+  "input": [
+   "midi"
+  ]
+ },
+ {
+  "id": "G_song_run",
+  "name": "Song Run",
+  "blurb": "Play a whole song's form at tempo.",
+  "unlock_lesson": "W.03",
+  "input": [
+   "midi"
+  ]
+ }
+]

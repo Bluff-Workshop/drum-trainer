@@ -1,0 +1,1506 @@
+[
+ {
+  "id": "MS_goodness_of_god",
+  "title": "Goodness of God",
+  "artist": "Bethel Music / Jenn Johnson",
+  "ccli": 7117726,
+  "bpm": 63,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Intro"
+   },
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus"
+   },
+   {
+    "name": "Bridge"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/7117726",
+  "meta_source": "https://www.multitracks.com/songs/Bethel-Music/Victory/Goodness-of-God/",
+  "weekly_pool": true,
+  "practice_for": [
+   "T.03",
+   "G.06"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_build_my_life",
+  "title": "Build My Life",
+  "artist": "Housefires / Pat Barrett",
+  "ccli": 7070345,
+  "bpm": 70,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Intro/Verse"
+   },
+   {
+    "name": "Chorus"
+   },
+   {
+    "name": "Bridge"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/7070345",
+  "meta_source": "https://www.worshiptogether.com/songs/build-my-life-pat-barrett/",
+  "weekly_pool": false,
+  "practice_for": [
+   "G.02",
+   "D.02"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_what_a_beautiful_name",
+  "title": "What a Beautiful Name",
+  "artist": "Hillsong Worship",
+  "ccli": 7068424,
+  "bpm": 68,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus"
+   },
+   {
+    "name": "Instrumental"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/7068424",
+  "meta_source": "https://www.multitracks.com/songs/hillsong-worship/what-a-beautiful-name-(radio-edit)/what-a-beautiful-name-(radio-edit)/",
+  "weekly_pool": true,
+  "practice_for": [
+   "T.03",
+   "G.06"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_10000_reasons",
+  "title": "10,000 Reasons (Bless the Lord)",
+  "artist": "Matt Redman",
+  "ccli": 6016351,
+  "bpm": 72.5,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Intro"
+   },
+   {
+    "name": "Chorus"
+   },
+   {
+    "name": "Verse"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/6016351",
+  "meta_source": "https://www.multitracks.com/songs/Matt-Redman/10,000-Reasons/10,000-Reasons/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.02",
+   "D.02"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_holy_forever",
+  "title": "Holy Forever",
+  "artist": "Chris Tomlin",
+  "ccli": 7201044,
+  "bpm": 72,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Intro"
+   },
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Pre-Chorus"
+   },
+   {
+    "name": "Chorus"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/7201044",
+  "meta_source": "https://www.multitracks.com/songs/Chris-Tomlin/Always/Holy-Forever/",
+  "weekly_pool": false,
+  "practice_for": [
+   "G.02",
+   "D.02"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_gratitude",
+  "title": "Gratitude",
+  "artist": "Brandon Lake",
+  "ccli": 7158417,
+  "bpm": 78,
+  "meter": "6/8",
+  "sections": [
+   {
+    "name": "Intro"
+   },
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus"
+   },
+   {
+    "name": "Channel"
+   },
+   {
+    "name": "Channel 2"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/7158417",
+  "meta_source": "https://www.multitracks.com/songs/Brandon-Lake/House-of-Miracles/Gratitude/",
+  "weekly_pool": false,
+  "practice_for": [
+   "T.06",
+   "G.09"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_cornerstone",
+  "title": "Cornerstone",
+  "artist": "Hillsong Worship",
+  "ccli": 6158927,
+  "bpm": 71.5,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus"
+   },
+   {
+    "name": "Instrumental"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/6158927",
+  "meta_source": "https://www.multitracks.com/songs/Hillsong/Cornerstone/Cornerstone/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.02",
+   "D.02"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_living_hope",
+  "title": "Living Hope",
+  "artist": "Phil Wickham",
+  "ccli": 7106807,
+  "bpm": 72,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Intro"
+   },
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/7106807",
+  "meta_source": "https://www.multitracks.com/songs/phil-wickham/living-hope/living-hope/",
+  "weekly_pool": false,
+  "practice_for": [
+   "G.02",
+   "D.02"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_way_maker",
+  "title": "Way Maker",
+  "artist": "Leeland (written by Sinach)",
+  "ccli": 7115744,
+  "bpm": 68,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Verse/Chorus loop"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/7115744",
+  "meta_source": "https://www.multitracks.com/songs/Leeland/Better-Word/Way-Maker/",
+  "weekly_pool": false,
+  "practice_for": [
+   "T.03",
+   "G.06"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_king_of_kings",
+  "title": "King of Kings",
+  "artist": "Hillsong Worship",
+  "ccli": 7127647,
+  "bpm": 68,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Intro"
+   },
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus"
+   },
+   {
+    "name": "Verse 3"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/7127647",
+  "meta_source": "https://www.multitracks.com/songs/hillsong-worship/awake/king-of-kings/",
+  "weekly_pool": true,
+  "practice_for": [
+   "T.03",
+   "G.06"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_firm_foundation",
+  "title": "Firm Foundation (He Won't)",
+  "artist": "Cody Carnes",
+  "ccli": 7188203,
+  "bpm": 75,
+  "meter": "6/8",
+  "sections": [
+   {
+    "name": "Intro"
+   },
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Bridge"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/7188203",
+  "meta_source": "https://www.multitracks.com/songs/Cody-Carnes/Firm-Foundation-(He-Won't)/Firm-Foundation-(He-Won't)/",
+  "weekly_pool": false,
+  "practice_for": [
+   "T.06",
+   "G.09"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_raise_a_hallelujah",
+  "title": "Raise a Hallelujah",
+  "artist": "Bethel Music",
+  "ccli": 7119315,
+  "bpm": 82,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Bridge"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/7119315",
+  "meta_source": "https://www.multitracks.com/songs/bethel-music/victory/raise-a-hallelujah/",
+  "weekly_pool": false,
+  "practice_for": [
+   "G.02",
+   "D.02"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_great_are_you_lord",
+  "title": "Great Are You Lord",
+  "artist": "All Sons & Daughters",
+  "ccli": 6460220,
+  "bpm": 72,
+  "meter": "6/8",
+  "sections": [
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus"
+   },
+   {
+    "name": "Bridge"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/6460220",
+  "meta_source": "https://www.multitracks.com/songs/all-sons-and-daughters/all-sons-and-daughters-live/great-are-you-lord/",
+  "weekly_pool": false,
+  "practice_for": [
+   "T.06",
+   "G.09"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_who_you_say_i_am",
+  "title": "Who You Say I Am",
+  "artist": "Hillsong Worship",
+  "ccli": 7102401,
+  "bpm": 86,
+  "meter": "6/8",
+  "sections": [
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus"
+   },
+   {
+    "name": "Bridge"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/7102401",
+  "meta_source": "https://www.multitracks.com/songs/hillsong-worship/there-is-more/who-you-say-i-am/",
+  "weekly_pool": false,
+  "practice_for": [
+   "T.06",
+   "G.09"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_in_christ_alone",
+  "title": "In Christ Alone",
+  "artist": "Keith Getty & Stuart Townend",
+  "ccli": 3350395,
+  "bpm": 68,
+  "meter": "3/4",
+  "sections": [
+   {
+    "name": "Intro"
+   },
+   {
+    "name": "Verse (each half)"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/3350395",
+  "meta_source": "https://www.multitracks.com/songs/mtcomplete/In-Christ-Alone/overview/",
+  "weekly_pool": true,
+  "practice_for": [
+   "T.06",
+   "G.09"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_love_of_god",
+  "title": "Love of God",
+  "artist": "Phil Wickham & Brandon Lake",
+  "ccli": 7241154,
+  "bpm": 74,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Intro"
+   },
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/7241154",
+  "meta_source": "https://www.multitracks.com/songs/Brandon-Lake/Love-of-God/Love-of-God/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.02",
+   "D.02"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_o_come_to_the_altar",
+  "title": "O Come to the Altar",
+  "artist": "Elevation Worship",
+  "ccli": 7051511,
+  "bpm": 70,
+  "meter": "6/8",
+  "sections": [
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/7051511",
+  "meta_source": "https://www.multitracks.com/songs/elevation-worship/here-as-in-heaven/o-come-to-the-altar/",
+  "weekly_pool": true,
+  "practice_for": [
+   "T.06",
+   "G.09"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_reckless_love",
+  "title": "Reckless Love",
+  "artist": "Cory Asbury",
+  "ccli": 7089641,
+  "bpm": 83,
+  "meter": "6/8",
+  "sections": [
+   {
+    "name": "Verse/Chorus loop"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/7089641",
+  "meta_source": "https://www.multitracks.com/songs/Cory-Asbury/Reckless-Love/Reckless-Love/charts/",
+  "weekly_pool": true,
+  "practice_for": [
+   "T.06",
+   "G.09"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_blessed_be_your_name",
+  "title": "Blessed Be Your Name",
+  "artist": "Matt Redman",
+  "ccli": 3798438,
+  "bpm": 116,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Pre-Chorus"
+   },
+   {
+    "name": "Chorus"
+   },
+   {
+    "name": "Bridge"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/3798438",
+  "meta_source": "https://www.multitracks.com/songs/Matt-Redman/Coming-Back-To-The-Heart/Blessed-Be-Your-Name/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.03",
+   "D.02"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_glorious_day",
+  "title": "Glorious Day",
+  "artist": "Passion / Kristian Stanfill",
+  "ccli": 7081388,
+  "bpm": 110,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus (end)"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/7081388",
+  "meta_source": "https://www.multitracks.com/songs/Passion/Worthy-of-Your-Name/Glorious-Day/overview/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.03",
+   "D.02"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_holy_is_the_lord",
+  "title": "Holy Is the Lord",
+  "artist": "Chris Tomlin",
+  "ccli": 4158039,
+  "bpm": 84,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Pre-Chorus"
+   },
+   {
+    "name": "Chorus"
+   },
+   {
+    "name": "Bridge"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/4158039",
+  "meta_source": "https://www.worshiptogether.com/songs/holy-is-the-lord-chris-tomlin/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.02",
+   "D.02"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_i_will_follow",
+  "title": "I Will Follow",
+  "artist": "Chris Tomlin",
+  "ccli": 5806878,
+  "bpm": 96,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Chorus"
+   },
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Bridge"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/5806878",
+  "meta_source": "https://www.multitracks.com/songs/Chris-Tomlin/And-If-Our-God-Is-For-Us/I-Will-Follow/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.02",
+   "D.02"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_hymn_of_heaven",
+  "title": "Hymn of Heaven",
+  "artist": "Phil Wickham",
+  "ccli": null,
+  "bpm": 71,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Intro"
+   },
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus"
+   }
+  ],
+  "songselect": null,
+  "meta_source": "https://www.multitracks.com/songs/Phil-Wickham/Hymn-of-Heaven/Hymn-of-Heaven/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.02",
+   "D.02"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_at_the_cross_love_ran_red",
+  "title": "At the Cross (Love Ran Red)",
+  "artist": "Chris Tomlin",
+  "ccli": null,
+  "bpm": 73,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Intro"
+   },
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus"
+   }
+  ],
+  "songselect": null,
+  "meta_source": "https://www.multitracks.com/songs/Chris-Tomlin/Love-Ran-Red/At-The-Cross-(Love-Ran-Red)/overview/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.02",
+   "D.02"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_amazing_grace_my_chains",
+  "title": "Amazing Grace (My Chains Are Gone)",
+  "artist": "Chris Tomlin",
+  "ccli": null,
+  "bpm": 63,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus"
+   }
+  ],
+  "songselect": null,
+  "meta_source": "https://www.multitracks.com/songs/chris-tomlin/see-the-morning/amazing-grace-(my-chains-are-gone)/",
+  "weekly_pool": true,
+  "practice_for": [
+   "T.03",
+   "G.06"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_everlasting_god",
+  "title": "Everlasting God",
+  "artist": "Brenton Brown / Chris Tomlin",
+  "ccli": null,
+  "bpm": 100,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Pre-Chorus"
+   },
+   {
+    "name": "Chorus"
+   }
+  ],
+  "songselect": null,
+  "meta_source": "https://www.multitracks.com/songs/MultiTracks/See-the-Morning/Everlasting-God/overview/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.02",
+   "D.02"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_come_as_you_are",
+  "title": "Come As You Are",
+  "artist": "Crowder",
+  "ccli": null,
+  "bpm": 67.5,
+  "meter": "6/8",
+  "sections": [
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus"
+   },
+   {
+    "name": "Bridge"
+   }
+  ],
+  "songselect": null,
+  "meta_source": "https://www.multitracks.com/songs/Crowder/Neon-Steeple/Come-As-You-Are/",
+  "weekly_pool": true,
+  "practice_for": [
+   "T.06",
+   "G.09"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_all_the_people_said_amen",
+  "title": "All the People Said Amen",
+  "artist": "Matt Maher",
+  "ccli": null,
+  "bpm": 95,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Intro"
+   },
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus"
+   }
+  ],
+  "songselect": null,
+  "meta_source": "https://www.multitracks.com/songs/Matt-Maher/All-The-People-Said-Amen/All-The-People-Said-Amen/charts/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.02",
+   "D.02"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_this_is_amazing_grace",
+  "title": "This Is Amazing Grace",
+  "artist": "Phil Wickham",
+  "ccli": 6333821,
+  "bpm": null,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/6333821",
+  "meta_source": "https://worshipchords.com/this-is-amazing-grace-chords/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.01"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_o_church_arise",
+  "title": "O Church Arise",
+  "artist": "Keith Getty & Stuart Townend",
+  "ccli": null,
+  "bpm": 99,
+  "meter": null,
+  "sections": [
+   {
+    "name": "Verse (A)"
+   },
+   {
+    "name": "Verse (B)"
+   }
+  ],
+  "songselect": null,
+  "meta_source": "https://www.weareworship.com/songs/chords/o-church-arise-put-your-armor-on-431/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.02",
+   "D.02"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_o_praise_the_name",
+  "title": "O Praise the Name (Anastasis)",
+  "artist": "Hillsong Worship",
+  "ccli": 7037787,
+  "bpm": null,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Intro"
+   },
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/7037787",
+  "meta_source": "https://worshipchords.com/o-praise-the-name-chords/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.01"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_hosanna_praise_is_rising",
+  "title": "Hosanna (Praise Is Rising)",
+  "artist": "Paul Baloche",
+  "ccli": 4662491,
+  "bpm": 114,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Pre-Chorus"
+   },
+   {
+    "name": "Chorus"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/4662491",
+  "meta_source": "https://worshipchords.com/hosanna-praise-is-rising-chords/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.03",
+   "D.02"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_made_for_more",
+  "title": "Made for More",
+  "artist": "Josh Baldwin",
+  "ccli": null,
+  "bpm": null,
+  "meter": null,
+  "sections": [
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus"
+   },
+   {
+    "name": "Bridge"
+   }
+  ],
+  "songselect": null,
+  "meta_source": "https://www.worshiptogether.com/songs/made-for-more-josh-baldwin/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.01"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_hear_our_praises",
+  "title": "Hear Our Praises",
+  "artist": "Hillsong (Reuben Morgan)",
+  "ccli": 2543402,
+  "bpm": null,
+  "meter": null,
+  "sections": [
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/2543402",
+  "meta_source": "https://www.worshiptogether.com/songs/hear-our-praises/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.01"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_here_i_am_lord",
+  "title": "Here I Am, Lord",
+  "artist": "Dan Schutte",
+  "ccli": null,
+  "bpm": null,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Refrain (end)"
+   }
+  ],
+  "songselect": null,
+  "meta_source": "https://www.hymnary.org/tune/here_i_am_lord_schutte",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.01"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_graves_into_gardens",
+  "title": "Graves Into Gardens",
+  "artist": "Elevation Worship",
+  "ccli": 7138219,
+  "bpm": null,
+  "meter": "6/8",
+  "sections": [
+   {
+    "name": "Intro"
+   },
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus"
+   },
+   {
+    "name": "Bridge"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/7138219",
+  "meta_source": "https://worshipchords.com/graves-into-gardens-chords/",
+  "weekly_pool": true,
+  "practice_for": [
+   "T.06",
+   "G.09"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_here_i_am_to_worship",
+  "title": "Here I Am to Worship",
+  "artist": "Tim Hughes",
+  "ccli": null,
+  "bpm": null,
+  "meter": null,
+  "sections": [
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus"
+   },
+   {
+    "name": "Bridge"
+   }
+  ],
+  "songselect": null,
+  "meta_source": "https://worshipchords.com/here-i-am-to-worship-chords/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.01"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_how_great_is_our_god",
+  "title": "How Great Is Our God",
+  "artist": "Chris Tomlin",
+  "ccli": 4348399,
+  "bpm": null,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus"
+   },
+   {
+    "name": "Bridge"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/4348399",
+  "meta_source": "https://worshipchords.com/how-great-is-our-god-chords/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.01"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_mighty_to_save",
+  "title": "Mighty to Save",
+  "artist": "Hillsong Worship",
+  "ccli": 4591782,
+  "bpm": null,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus"
+   },
+   {
+    "name": "Bridge"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/4591782",
+  "meta_source": "https://worshipchords.com/mighty-to-save-chords/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.01"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_lead_me_to_the_cross",
+  "title": "Lead Me to the Cross",
+  "artist": "Hillsong (Brooke Fraser)",
+  "ccli": 4785828,
+  "bpm": null,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Intro/Verse"
+   },
+   {
+    "name": "Pre-Chorus"
+   },
+   {
+    "name": "Chorus"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/4785828",
+  "meta_source": "https://worshipchords.com/lead-me-to-the-cross-chords/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.01"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_run_to_the_father",
+  "title": "Run to the Father",
+  "artist": "Cody Carnes",
+  "ccli": 7133494,
+  "bpm": null,
+  "meter": "6/8",
+  "sections": [
+   {
+    "name": "Intro/Verse"
+   },
+   {
+    "name": "Verse end"
+   },
+   {
+    "name": "Chorus"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/7133494",
+  "meta_source": "https://worshipchords.com/run-to-the-father-chords/",
+  "weekly_pool": true,
+  "practice_for": [
+   "T.06",
+   "G.09"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_above_all",
+  "title": "Above All",
+  "artist": "Lenny LeBlanc & Paul Baloche",
+  "ccli": null,
+  "bpm": null,
+  "meter": null,
+  "sections": [
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus"
+   }
+  ],
+  "songselect": null,
+  "meta_source": "https://worshipchords.com/above-all/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.01"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_how_deep_the_fathers_love",
+  "title": "How Deep the Father's Love for Us",
+  "artist": "Stuart Townend",
+  "ccli": 1558110,
+  "bpm": null,
+  "meter": "3/4",
+  "sections": [
+   {
+    "name": "Verse"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/1558110",
+  "meta_source": "https://worshipchords.com/how-deep-the-fathers-love-for-us-chords/",
+  "weekly_pool": true,
+  "practice_for": [
+   "T.06",
+   "G.09"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_ancient_words",
+  "title": "Ancient Words",
+  "artist": "Lynn DeShazo",
+  "ccli": null,
+  "bpm": null,
+  "meter": null,
+  "sections": [
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus (start)"
+   }
+  ],
+  "songselect": null,
+  "meta_source": "https://worshipchords.com/ancient-words-chords/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.01"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_lay_me_down",
+  "title": "Lay Me Down",
+  "artist": "Chris Tomlin",
+  "ccli": 6223577,
+  "bpm": null,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/6223577",
+  "meta_source": "https://worshipchords.com/lay-me-down/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.01"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_your_grace_is_enough",
+  "title": "Your Grace Is Enough",
+  "artist": "Chris Tomlin / Matt Maher",
+  "ccli": 4477026,
+  "bpm": null,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Pre-Chorus"
+   },
+   {
+    "name": "Chorus"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/4477026",
+  "meta_source": "https://worshipchords.com/your-grace-is-enough-chords/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.01"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_the_wonderful_cross",
+  "title": "The Wonderful Cross",
+  "artist": "Chris Tomlin / Matt Redman",
+  "ccli": 3148435,
+  "bpm": null,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/3148435",
+  "meta_source": "https://worshipchords.com/the-wonderful-cross-chords/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.01"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_thank_you_jesus_for_the_blood",
+  "title": "Thank You Jesus for the Blood",
+  "artist": "Charity Gayle",
+  "ccli": 7172456,
+  "bpm": null,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/7172456",
+  "meta_source": "https://worshipchords.com/thank-you-jesus-for-the-blood-chords/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.01"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_open_the_eyes_of_my_heart",
+  "title": "Open the Eyes of My Heart",
+  "artist": "Paul Baloche",
+  "ccli": 2298355,
+  "bpm": null,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus"
+   },
+   {
+    "name": "Bridge"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/2298355",
+  "meta_source": "https://worshipchords.com/open-the-eyes-of-my-heart-chords/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.01"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_chain_breaker",
+  "title": "Chain Breaker",
+  "artist": "Zach Williams",
+  "ccli": null,
+  "bpm": null,
+  "meter": null,
+  "sections": [
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus (start)"
+   }
+  ],
+  "songselect": null,
+  "meta_source": "https://worshipchords.com/chain-breaker-chords/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.01"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_change_my_heart_oh_god",
+  "title": "Change My Heart Oh God",
+  "artist": "Eddie Espinosa",
+  "ccli": null,
+  "bpm": null,
+  "meter": null,
+  "sections": [
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus"
+   }
+  ],
+  "songselect": null,
+  "meta_source": "https://worshipchords.com/change-my-heart-oh-god-chords/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.01"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_come_now_is_the_time",
+  "title": "Come Now Is the Time to Worship",
+  "artist": "Brian Doerksen",
+  "ccli": 2430948,
+  "bpm": null,
+  "meter": "4/4",
+  "sections": [
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus"
+   }
+  ],
+  "songselect": "https://songselect.ccli.com/songs/2430948",
+  "meta_source": "https://worshipchords.com/come-now-is-the-time-to-worship-chords/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.01"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_come_thou_fount_come_thou_king",
+  "title": "Come Thou Fount, Come Thou King",
+  "artist": "Thomas Miller (Gateway)",
+  "ccli": null,
+  "bpm": null,
+  "meter": null,
+  "sections": [
+   {
+    "name": "Intro"
+   },
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Chorus (start)"
+   }
+  ],
+  "songselect": null,
+  "meta_source": "https://worshipchords.com/come-thou-fount-come-thou-king-chords/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.01"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_shine_jesus_shine",
+  "title": "Shine, Jesus, Shine",
+  "artist": "Graham Kendrick",
+  "ccli": null,
+  "bpm": null,
+  "meter": null,
+  "sections": [
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Pre-Chorus"
+   },
+   {
+    "name": "Chorus"
+   }
+  ],
+  "songselect": null,
+  "meta_source": "https://worshipchords.com/shine-jesus-shine-chords/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.01"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_the_potters_hand",
+  "title": "The Potter's Hand",
+  "artist": "Darlene Zschech (Hillsong)",
+  "ccli": null,
+  "bpm": null,
+  "meter": null,
+  "sections": [
+   {
+    "name": "Verse"
+   }
+  ],
+  "songselect": null,
+  "meta_source": "https://worshipchords.com/the-potters-hand-chords/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.01"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_christ_above_me",
+  "title": "Christ Above Me",
+  "artist": "John Chisum & George Searcy",
+  "ccli": null,
+  "bpm": null,
+  "meter": null,
+  "sections": [
+   {
+    "name": "Chorus"
+   }
+  ],
+  "songselect": null,
+  "meta_source": "https://worshipchords.com/christ-above-me-chords/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.01"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_for_all_youve_done",
+  "title": "For All You've Done",
+  "artist": "Hillsong (Reuben Morgan)",
+  "ccli": null,
+  "bpm": null,
+  "meter": null,
+  "sections": [
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Pre-Chorus"
+   },
+   {
+    "name": "Chorus"
+   }
+  ],
+  "songselect": null,
+  "meta_source": "https://worshipchords.com/for-all-youve-done-chords/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.01"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_more_like_jesus",
+  "title": "More Like Jesus",
+  "artist": "Passion / Kristian Stanfill",
+  "ccli": null,
+  "bpm": null,
+  "meter": null,
+  "sections": [
+   {
+    "name": "Intro"
+   },
+   {
+    "name": "Verse"
+   }
+  ],
+  "songselect": null,
+  "meta_source": "https://worshipchords.com/more-like-jesus-chords/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.01"
+  ],
+  "reviewed": false
+ },
+ {
+  "id": "MS_sing_wherever_i_go",
+  "title": "Sing Wherever I Go",
+  "artist": "We The Kingdom",
+  "ccli": null,
+  "bpm": null,
+  "meter": null,
+  "sections": [
+   {
+    "name": "Chorus"
+   },
+   {
+    "name": "Verse"
+   },
+   {
+    "name": "Bridge"
+   }
+  ],
+  "songselect": null,
+  "meta_source": "https://worshipchords.com/sing-wherever-i-go-chords/",
+  "weekly_pool": true,
+  "practice_for": [
+   "G.01"
+  ],
+  "reviewed": false
+ }
+]

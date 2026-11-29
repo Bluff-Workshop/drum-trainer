@@ -1,0 +1,1025 @@
+[
+ {
+  "id": "F.01",
+  "track": "F",
+  "title": "Kit setup, grip and posture",
+  "prereqs": [],
+  "pass_criteria": {
+   "type": "self_check"
+  },
+  "assets": {},
+  "content": "content/F.01.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "F.02",
+  "track": "F",
+  "title": "Pad mapping and latency calibration",
+  "prereqs": [
+   "F.01"
+  ],
+  "pass_criteria": {
+   "type": "self_check"
+  },
+  "assets": {},
+  "content": "content/F.02.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "F.03",
+  "track": "F",
+  "title": "Reading drum notation and grids",
+  "prereqs": [],
+  "pass_criteria": {
+   "type": "quiz",
+   "score": 0.9
+  },
+  "assets": {
+   "quizzes": [
+    "Q_voices"
+   ]
+  },
+  "content": "content/F.03.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "F.04",
+  "track": "F",
+  "title": "Counting 8ths, 16ths, triplets and 6/8",
+  "prereqs": [
+   "F.03"
+  ],
+  "pass_criteria": {
+   "type": "quiz",
+   "score": 0.9
+  },
+  "assets": {
+   "quizzes": [
+    "Q_counting"
+   ]
+  },
+  "content": "content/F.04.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "T.01",
+  "track": "T",
+  "title": "Locking quarters and eighths to the click",
+  "prereqs": [
+   "F.02"
+  ],
+  "pass_criteria": {
+   "type": "timing",
+   "bpm": 80,
+   "subdivision": 8,
+   "max_err_ms": 30,
+   "bars": 8
+  },
+  "assets": {},
+  "content": "content/T.01.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "T.02",
+  "track": "T",
+  "title": "Sixteenth accuracy",
+  "prereqs": [
+   "T.01"
+  ],
+  "pass_criteria": {
+   "type": "timing",
+   "bpm": 80,
+   "subdivision": 16,
+   "max_err_ms": 25,
+   "bars": 8
+  },
+  "assets": {},
+  "content": "content/T.02.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "T.03",
+  "track": "T",
+  "title": "Slow-tempo control",
+  "prereqs": [
+   "T.01"
+  ],
+  "pass_criteria": {
+   "type": "timing",
+   "bpm": 60,
+   "subdivision": 8,
+   "max_err_ms": 25,
+   "bars": 8
+  },
+  "assets": {},
+  "content": "content/T.03.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "T.04",
+  "track": "T",
+  "title": "Gap click: two bars on, two off",
+  "prereqs": [
+   "T.02"
+  ],
+  "pass_criteria": {
+   "type": "gap_click",
+   "bpm": 76,
+   "max_err_ms": 25,
+   "bars_on": 2,
+   "bars_off": 2,
+   "bars": 16
+  },
+  "assets": {},
+  "content": "content/T.04.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "T.05",
+  "track": "T",
+  "title": "Gap click: one bar on, three off",
+  "prereqs": [
+   "T.04"
+  ],
+  "pass_criteria": {
+   "type": "gap_click",
+   "bpm": 76,
+   "max_err_ms": 25,
+   "bars_on": 1,
+   "bars_off": 3,
+   "bars": 16
+  },
+  "assets": {},
+  "content": "content/T.05.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "T.06",
+  "track": "T",
+  "title": "6/8 and 3/4 time",
+  "prereqs": [
+   "F.04",
+   "T.01"
+  ],
+  "pass_criteria": {
+   "type": "groove",
+   "bpm": 58,
+   "max_err_ms": 30,
+   "note_accuracy": 0.9,
+   "bars": 8
+  },
+  "assets": {
+   "grooves": [
+    "GR_six_eight"
+   ]
+  },
+  "content": "content/T.06.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "R.01",
+  "track": "R",
+  "title": "Single strokes: evenness and endurance",
+  "prereqs": [
+   "T.01"
+  ],
+  "pass_criteria": {
+   "type": "timing",
+   "bpm": 90,
+   "subdivision": 16,
+   "max_err_ms": 25,
+   "bars": 8
+  },
+  "assets": {
+   "rudiments": [
+    "RU_single_stroke"
+   ]
+  },
+  "content": "content/R.01.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "R.02",
+  "track": "R",
+  "title": "Double strokes",
+  "prereqs": [
+   "R.01"
+  ],
+  "pass_criteria": {
+   "type": "timing",
+   "bpm": 80,
+   "subdivision": 16,
+   "max_err_ms": 25,
+   "bars": 8
+  },
+  "assets": {
+   "rudiments": [
+    "RU_double_stroke"
+   ]
+  },
+  "content": "content/R.02.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "R.03",
+  "track": "R",
+  "title": "Paradiddles",
+  "prereqs": [
+   "R.02"
+  ],
+  "pass_criteria": {
+   "type": "timing",
+   "bpm": 80,
+   "subdivision": 16,
+   "max_err_ms": 25,
+   "bars": 8
+  },
+  "assets": {
+   "rudiments": [
+    "RU_paradiddle"
+   ]
+  },
+  "content": "content/R.03.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "R.04",
+  "track": "R",
+  "title": "Five, six and seven stroke rolls",
+  "prereqs": [
+   "R.02"
+  ],
+  "pass_criteria": {
+   "type": "timing",
+   "bpm": 76,
+   "subdivision": 16,
+   "max_err_ms": 30,
+   "bars": 8
+  },
+  "assets": {
+   "rudiments": [
+    "RU_five_stroke",
+    "RU_six_stroke",
+    "RU_seven_stroke"
+   ]
+  },
+  "content": "content/R.04.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "R.05",
+  "track": "R",
+  "title": "Flams",
+  "prereqs": [
+   "R.01"
+  ],
+  "pass_criteria": {
+   "type": "self_check"
+  },
+  "assets": {
+   "rudiments": [
+    "RU_flam",
+    "RU_flam_tap",
+    "RU_flam_accent"
+   ]
+  },
+  "content": "content/R.05.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "R.06",
+  "track": "R",
+  "title": "Drags",
+  "prereqs": [
+   "R.05"
+  ],
+  "pass_criteria": {
+   "type": "self_check"
+  },
+  "assets": {
+   "rudiments": [
+    "RU_drag",
+    "RU_single_drag_tap"
+   ]
+  },
+  "content": "content/R.06.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "R.07",
+  "track": "R",
+  "title": "Paradiddle family",
+  "prereqs": [
+   "R.03",
+   "R.05"
+  ],
+  "pass_criteria": {
+   "type": "timing",
+   "bpm": 76,
+   "subdivision": 12,
+   "max_err_ms": 30,
+   "bars": 8
+  },
+  "assets": {
+   "rudiments": [
+    "RU_double_paradiddle",
+    "RU_paradiddle_diddle",
+    "RU_flam_paradiddle"
+   ]
+  },
+  "content": "content/R.07.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "R.08",
+  "track": "R",
+  "title": "Accents and taps",
+  "prereqs": [
+   "R.01"
+  ],
+  "pass_criteria": {
+   "type": "dynamics",
+   "bpm": 80,
+   "level_accuracy": 0.85,
+   "bars": 8
+  },
+  "assets": {
+   "rudiments": [
+    "RU_paradiddle"
+   ]
+  },
+  "content": "content/R.08.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "G.01",
+  "track": "G",
+  "title": "Money beat, cleaned up",
+  "prereqs": [
+   "T.01"
+  ],
+  "pass_criteria": {
+   "type": "groove",
+   "bpm": 90,
+   "max_err_ms": 25,
+   "note_accuracy": 0.95,
+   "bars": 8
+  },
+  "assets": {
+   "grooves": [
+    "GR_quarter_rock",
+    "GR_eighth_rock"
+   ]
+  },
+  "content": "content/G.01.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "G.02",
+  "track": "G",
+  "title": "Kick placement: the push",
+  "prereqs": [
+   "G.01"
+  ],
+  "pass_criteria": {
+   "type": "groove",
+   "bpm": 76,
+   "max_err_ms": 30,
+   "note_accuracy": 0.9,
+   "bars": 8
+  },
+  "assets": {
+   "grooves": [
+    "GR_push_kick"
+   ]
+  },
+  "content": "content/G.02.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "G.03",
+  "track": "G",
+  "title": "Four on the floor",
+  "prereqs": [
+   "G.01"
+  ],
+  "pass_criteria": {
+   "type": "groove",
+   "bpm": 120,
+   "max_err_ms": 30,
+   "note_accuracy": 0.9,
+   "bars": 8
+  },
+  "assets": {
+   "grooves": [
+    "GR_four_floor"
+   ]
+  },
+  "content": "content/G.03.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "G.04",
+  "track": "G",
+  "title": "Ride and crash choruses",
+  "prereqs": [
+   "G.02"
+  ],
+  "pass_criteria": {
+   "type": "groove",
+   "bpm": 76,
+   "max_err_ms": 30,
+   "note_accuracy": 0.9,
+   "bars": 8
+  },
+  "assets": {
+   "grooves": [
+    "GR_ride_chorus"
+   ]
+  },
+  "content": "content/G.04.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "G.05",
+  "track": "G",
+  "title": "Half-time",
+  "prereqs": [
+   "G.02"
+  ],
+  "pass_criteria": {
+   "type": "groove",
+   "bpm": 72,
+   "max_err_ms": 30,
+   "note_accuracy": 0.9,
+   "bars": 8
+  },
+  "assets": {
+   "grooves": [
+    "GR_halftime"
+   ]
+  },
+  "content": "content/G.05.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "G.06",
+  "track": "G",
+  "title": "Floor tom and rim verses",
+  "prereqs": [
+   "G.01"
+  ],
+  "pass_criteria": {
+   "type": "groove",
+   "bpm": 72,
+   "max_err_ms": 30,
+   "note_accuracy": 0.9,
+   "bars": 8
+  },
+  "assets": {
+   "grooves": [
+    "GR_floor_build"
+   ]
+  },
+  "content": "content/G.06.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "G.07",
+  "track": "G",
+  "title": "Ambient tom grooves",
+  "prereqs": [
+   "G.06",
+   "T.02"
+  ],
+  "pass_criteria": {
+   "type": "groove",
+   "bpm": 72,
+   "max_err_ms": 30,
+   "note_accuracy": 0.9,
+   "bars": 8
+  },
+  "assets": {
+   "grooves": [
+    "GR_tom_groove"
+   ]
+  },
+  "content": "content/G.07.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "G.08",
+  "track": "G",
+  "title": "Sixteenth-note hats",
+  "prereqs": [
+   "G.02",
+   "T.02"
+  ],
+  "pass_criteria": {
+   "type": "groove",
+   "bpm": 72,
+   "max_err_ms": 25,
+   "note_accuracy": 0.9,
+   "bars": 8
+  },
+  "assets": {
+   "grooves": [
+    "GR_sixteenth"
+   ]
+  },
+  "content": "content/G.08.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "G.09",
+  "track": "G",
+  "title": "6/8 and 3/4 grooves",
+  "prereqs": [
+   "T.06",
+   "G.01"
+  ],
+  "pass_criteria": {
+   "type": "groove",
+   "bpm": 90,
+   "max_err_ms": 30,
+   "note_accuracy": 0.9,
+   "bars": 8
+  },
+  "assets": {
+   "grooves": [
+    "GR_three_four",
+    "GR_six_eight"
+   ]
+  },
+  "content": "content/G.09.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "D.01",
+  "track": "D",
+  "title": "Ghost notes and backbeat contrast",
+  "prereqs": [
+   "G.08",
+   "R.08"
+  ],
+  "pass_criteria": {
+   "type": "dynamics",
+   "bpm": 80,
+   "level_accuracy": 0.85,
+   "bars": 8
+  },
+  "assets": {
+   "grooves": [
+    "GR_ghost"
+   ]
+  },
+  "content": "content/D.01.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "D.02",
+  "track": "D",
+  "title": "Short fills that land on one",
+  "prereqs": [
+   "G.01"
+  ],
+  "pass_criteria": {
+   "type": "groove",
+   "bpm": 80,
+   "max_err_ms": 30,
+   "note_accuracy": 0.9,
+   "bars": 8
+  },
+  "assets": {
+   "fills": [
+    "FL_beat4_snare"
+   ]
+  },
+  "content": "content/D.02.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "D.03",
+  "track": "D",
+  "title": "Two-beat fills",
+  "prereqs": [
+   "D.02",
+   "T.02"
+  ],
+  "pass_criteria": {
+   "type": "groove",
+   "bpm": 76,
+   "max_err_ms": 30,
+   "note_accuracy": 0.9,
+   "bars": 8
+  },
+  "assets": {
+   "fills": [
+    "FL_two_beat_toms"
+   ]
+  },
+  "content": "content/D.03.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "D.04",
+  "track": "D",
+  "title": "Full-bar fills",
+  "prereqs": [
+   "D.03"
+  ],
+  "pass_criteria": {
+   "type": "groove",
+   "bpm": 72,
+   "max_err_ms": 30,
+   "note_accuracy": 0.9,
+   "bars": 8
+  },
+  "assets": {
+   "fills": [
+    "FL_full_bar"
+   ]
+  },
+  "content": "content/D.04.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "D.05",
+  "track": "D",
+  "title": "Builds",
+  "prereqs": [
+   "D.02",
+   "G.06"
+  ],
+  "pass_criteria": {
+   "type": "dynamics",
+   "bpm": 72,
+   "level_accuracy": 0.85,
+   "bars": 8
+  },
+  "assets": {
+   "fills": [
+    "FL_floor_build"
+   ]
+  },
+  "content": "content/D.05.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "D.06",
+  "track": "D",
+  "title": "6/8 fills",
+  "prereqs": [
+   "G.09",
+   "D.02"
+  ],
+  "pass_criteria": {
+   "type": "groove",
+   "bpm": 58,
+   "max_err_ms": 30,
+   "note_accuracy": 0.9,
+   "bars": 8
+  },
+  "assets": {
+   "fills": [
+    "FL_six_eight"
+   ]
+  },
+  "content": "content/D.06.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "D.07",
+  "track": "D",
+  "title": "Cymbal swells and quiet playing",
+  "prereqs": [
+   "F.01"
+  ],
+  "pass_criteria": {
+   "type": "self_check"
+  },
+  "assets": {},
+  "content": "content/D.07.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "W.01",
+  "track": "W",
+  "title": "Song dynamics map",
+  "prereqs": [
+   "G.01"
+  ],
+  "pass_criteria": {
+   "type": "quiz",
+   "score": 0.9
+  },
+  "assets": {
+   "quizzes": [
+    "Q_dynamics"
+   ]
+  },
+  "content": "content/W.01.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "W.02",
+  "track": "W",
+  "title": "Playing with tracks, click and cues",
+  "prereqs": [
+   "T.04"
+  ],
+  "pass_criteria": {
+   "type": "self_check"
+  },
+  "assets": {},
+  "content": "content/W.02.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "W.03",
+  "track": "W",
+  "title": "Verse to chorus transitions",
+  "prereqs": [
+   "D.02",
+   "G.04",
+   "W.01"
+  ],
+  "pass_criteria": {
+   "type": "self_check"
+  },
+  "assets": {},
+  "content": "content/W.03.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "W.04",
+  "track": "W",
+  "title": "Leading a build through the bridge",
+  "prereqs": [
+   "D.05",
+   "W.03"
+  ],
+  "pass_criteria": {
+   "type": "dynamics",
+   "bpm": 72,
+   "level_accuracy": 0.85,
+   "bars": 16
+  },
+  "assets": {
+   "fills": [
+    "FL_floor_build"
+   ]
+  },
+  "content": "content/W.04.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ },
+ {
+  "id": "W.05",
+  "track": "W",
+  "title": "Playing less: space under a quiet set",
+  "prereqs": [
+   "G.06",
+   "W.01"
+  ],
+  "pass_criteria": {
+   "type": "self_check"
+  },
+  "assets": {},
+  "content": "content/W.05.md",
+  "review_days": [
+   1,
+   3,
+   7,
+   14,
+   30
+  ]
+ }
+]

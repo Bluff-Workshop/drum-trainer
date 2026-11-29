@@ -1,0 +1,73 @@
+[
+ {
+  "id": "FL_beat4_snare",
+  "name": "One-beat snare fill",
+  "meter": "4/4",
+  "subdivision": 16,
+  "bars": 1,
+  "bpm": 80,
+  "lanes": {
+   "hh_closed": "x.x.x.x.x.x.....",
+   "snare": "....X.......xxxx",
+   "kick": "x.......x......."
+  }
+ },
+ {
+  "id": "FL_two_beat_toms",
+  "name": "Two-beat tom fill",
+  "meter": "4/4",
+  "subdivision": 16,
+  "bars": 1,
+  "bpm": 76,
+  "lanes": {
+   "hh_closed": "x.x.x.x.........",
+   "snare": "....X...xxxx....",
+   "tom_high": "............xx..",
+   "tom_floor": "..............xx",
+   "kick": "x..............."
+  }
+ },
+ {
+  "id": "FL_full_bar",
+  "name": "One-bar descending fill",
+  "meter": "4/4",
+  "subdivision": 16,
+  "bars": 1,
+  "bpm": 72,
+  "lanes": {
+   "snare": "xxxx............",
+   "tom_high": "....xxxx........",
+   "tom_mid": "........xxxx....",
+   "tom_floor": "............xxxx",
+   "kick": "x...x...x...x..."
+  }
+ },
+ {
+  "id": "FL_floor_build",
+  "name": "Two-bar snare and floor build",
+  "meter": "4/4",
+  "subdivision": 8,
+  "bars": 2,
+  "bpm": 72,
+  "lanes": {
+   "snare": "x.x.x.x.xxxxXXXX",
+   "tom_floor": "x.x.x.x.xxxxXXXX",
+   "kick": "x.x.x.x.x.x.x.x."
+  },
+  "notes": "Start soft; velocity should rise across both bars."
+ },
+ {
+  "id": "FL_six_eight",
+  "name": "6/8 turnaround fill",
+  "meter": "6/8",
+  "subdivision": 8,
+  "bars": 1,
+  "bpm": 58,
+  "lanes": {
+   "hh_closed": "xxx...",
+   "snare": "...xx.",
+   "tom_floor": ".....x",
+   "kick": "x....."
+  }
+ }
+]

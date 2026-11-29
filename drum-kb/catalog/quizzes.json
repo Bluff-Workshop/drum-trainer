@@ -1,0 +1,58 @@
+[
+ {
+  "id": "Q_voices",
+  "lesson": "F.03",
+  "type": "generated",
+  "prompt": "Which drum or cymbal is this?",
+  "params": {
+   "voices": [
+    "kick",
+    "snare",
+    "rim",
+    "hh_closed",
+    "hh_open",
+    "hh_pedal",
+    "tom_high",
+    "tom_mid",
+    "tom_floor",
+    "crash",
+    "ride",
+    "ride_bell"
+   ]
+  }
+ },
+ {
+  "id": "Q_counting",
+  "lesson": "F.04",
+  "type": "generated",
+  "prompt": "Where in the count does this hit land?",
+  "params": {
+   "subdivisions": [
+    8,
+    12,
+    16
+   ],
+   "meters": [
+    "4/4",
+    "3/4",
+    "6/8"
+   ]
+  }
+ },
+ {
+  "id": "Q_dynamics",
+  "lesson": "W.01",
+  "type": "generated",
+  "prompt": "What should the kit be doing in this section?",
+  "params": {
+   "sections": [
+    "Intro",
+    "Verse",
+    "Pre-Chorus",
+    "Chorus",
+    "Bridge",
+    "Tag"
+   ]
+  }
+ }
+]
