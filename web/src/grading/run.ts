@@ -8,6 +8,7 @@ import { onHit, type Hit } from '../hits';
 import { loadCalibration } from './calrun';
 import { stopPlayback } from '../playback';
 import { SIM } from '../env';
+import { addActive } from '../progressStore';
 
 export type Source = 'midi' | 'mic' | 'tap';
 export interface RunSpec {
@@ -70,7 +71,7 @@ export async function startRun(spec: RunSpec): Promise<void> {
   const poll = setInterval(() => {
     if (spec.source === 'midi' && midi.get().status !== 'on') return cancelRun('The kit disconnected. Nothing was saved.');
     const now = c.currentTime - (c.outputLatency || c.baseLatency || 0);
-    if (now >= end + tail) { stopAll?.(); stopAll = null; run.set({ phase: 'done' }); spec.done(hits, t0, beat); return; }
+    if (now >= end + tail) { stopAll?.(); stopAll = null; run.set({ phase: 'done' }); if (spec.source !== 'tap' ? hits.length : true) void addActive(end - start); spec.done(hits, t0, beat); return; }
     if (now < t0) run.set({ phase: 'countin', count: Math.max(1, Math.floor((now - start) / beat) + 1) });
     else { const at = Math.min(spec.bars * bpb - 0.001, (now - t0) / beat); run.set({ phase: 'playing', bar: Math.floor(at / bpb), slot: Math.floor((at % bpb) / spec.slot + 1e-6) }); }
   }, 30);

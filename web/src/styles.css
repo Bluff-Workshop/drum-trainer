@@ -90,7 +90,7 @@ table.grid tr.counts td { border:0; color:var(--muted); font-weight:500; }
 .sticking b { min-width:24px; text-align:center; background:var(--card2); border-radius:6px; padding:6px 3px; font-size:18px; } .sticking b.accent { background:var(--accent); color:var(--on-accent); } .sticking b.grace { font-size:13px; font-weight:500; color:var(--muted); min-width:16px; }
 .md h3 { color:var(--ink); text-transform:none; letter-spacing:0; font-size:17px; margin:18px 0 6px; }
 .sticon { display:inline-block; width:1.5em; font-style:normal; text-align:center; }
-.path > * { min-width:0; } table.grid th { width:4.8em; } table.grid td { overflow:hidden; font-size:12px; padding-left:0; padding-right:0; }
+.path > * { min-width:0; } table.grid th { width:5.6em; } table.grid td { overflow:hidden; font-size:12px; padding-left:0; padding-right:0; }
 
 .wide { width:100%; } .live { font-size:22px; font-weight:700; text-align:center; margin:8px 0; font-variant-numeric:tabular-nums; }
 select { font:inherit; padding:8px; border-radius:10px; border:1px solid var(--line); background:var(--card2); color:var(--ink); }
@@ -99,3 +99,9 @@ select { font:inherit; padding:8px; border-radius:10px; border:1px solid var(--l
   .runner .runtop { position:fixed; z-index:20; inset:0 0 auto 0; height:env(viewport-segment-height 0 0, 50vh); overflow:auto; background:var(--bg); padding:12px; }
   .runner .runbottom { position:fixed; z-index:20; inset:env(viewport-segment-top 0 1, 50vh) 0 0 0; background:var(--bg); padding:12px; display:flex; flex-direction:column; justify-content:center; }
 }
+
+a.btn { display:inline-block; text-decoration:none; border:1px solid var(--line); border-radius:12px; padding:6px 12px; background:var(--card2); font-weight:600; }
+ol.queue, ol.form { list-style:none; padding:0; margin:8px 0 0; } ol.queue li, ol.form li { display:flex; gap:10px; justify-content:space-between; align-items:center; padding:10px 0; border-top:1px solid var(--line); flex-wrap:wrap; }
+ol.queue li > span, ol.form li > span:first-child { flex:1; min-width:0; } ol.queue small, ol.form small, .list small { display:block; color:var(--muted); }
+ol.form li.now { background:rgb(var(--accent-rgb) / var(--wash)); border-radius:8px; padding-left:8px; padding-right:8px; }
+.bars { display:flex; gap:6px; align-items:flex-end; } .bars div { flex:1; text-align:center; font-size:12px; } .bars i { display:block; background:var(--accent); border-radius:4px 4px 0 0; margin:2px 0; } .bars small { color:var(--muted); font-size:10px; }

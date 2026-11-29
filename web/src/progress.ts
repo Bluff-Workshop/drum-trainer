@@ -27,7 +27,9 @@ export function applyAttempt(prev: LessonProgress | undefined, lesson: Lesson, r
   p.updated_at = now;
   const rd = lesson.review_days;
   if (isReviewDue(prev, day)) {
-    if (!r.met || !r.atTarget) { p.review_index = 0; p.next_review_day = addDays(day, 1); return { lp: p, event: 'review_failed' }; }
+    // Practice below target tempo neither passes nor fails a review.
+    if (!r.atTarget) return { lp: p, event: 'none' };
+    if (!r.met) { p.review_index = 0; p.next_review_day = addDays(day, 1); return { lp: p, event: 'review_failed' }; }
     p.review_index += 1;
     if (p.review_index >= rd.length) { p.mastered = true; p.next_review_day = undefined; return { lp: p, event: 'mastered' }; }
     p.next_review_day = addDays(day, rd[p.review_index] - rd[p.review_index - 1]);

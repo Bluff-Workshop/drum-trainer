@@ -62,6 +62,8 @@ Built (figures marked provisional until tried on the kit):
 ## 7. Audio engine
 One AudioContext created on the first tap; look-ahead click scheduler; synthesized click and drum voices; capture worklet with frame stamps. Module-level singletons for audio and MIDI.
 
+Song play-along: section lengths aren't known, so each starts at 8 bars and the player edits the form. Energy and groove per section are generic suggestions by section name.
+
 ## 8. Lesson content
 Markdown in `content/{lesson}.md` with one token per line: `{{groove:ID}}`, `{{fill:ID}}`, `{{rudiment:ID}}`, `{{song:ID}}`, `{{quiz:ID}}`, `{{tool:metronome:bpm=N}}`.
 
