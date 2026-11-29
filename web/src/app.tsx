@@ -4,6 +4,8 @@ import { Today, Path, Songs, Progress, Settings } from './ui/Screens';
 import { Tools } from './ui/Tools';
 import { setVoices } from './midi/midi';
 import { saveStatus } from './store';
+import { loadProgress } from './progressStore';
+import { stopPlayback } from './playback';
 import { useStore } from './store';
 import { update, applyUpdate } from './update';
 
@@ -39,7 +41,8 @@ export function App() {
   const hash = useHash();
   const upd = useStore(update);
   const save = useStore(saveStatus);
-  useEffect(() => { loadCatalog().then(c => { setVoices(c.voices); setCat(c); }).catch(e => setErr(String(e))); }, []);
+  useEffect(() => stopPlayback, [location.hash]);
+  useEffect(() => { void loadProgress(); loadCatalog().then(c => { setVoices(c.voices); setCat(c); }).catch(e => setErr(String(e))); }, []);
   const [, route = 'today', arg] = hash.split('/');
   const active = route === 'lesson' ? 'path' : NAV.some(n => n.route === route) ? route : 'today';
   let body;

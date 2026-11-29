@@ -1,5 +1,9 @@
 import { useEffect, useState } from 'preact/hooks';
-import { lessonMaterial, passText, type Catalog, type Lesson } from '../catalog';
+import type { Catalog } from '../catalog';
+import { LessonView, STATE_TEXT } from './Lesson';
+import { computeStates } from '../progress';
+import { progress } from '../progressStore';
+import { useStore } from '../store';
 import { getThemePref, setThemePref, type ThemePref } from '../theme';
 
 export function Today({ cat }: { cat: Catalog }) {
@@ -16,22 +20,9 @@ export function Today({ cat }: { cat: Catalog }) {
   );
 }
 
-function LessonDetail({ cat, lesson }: { cat: Catalog; lesson: Lesson }) {
-  const material = lessonMaterial(cat, lesson);
-  return (
-    <article class="card">
-      <h2><span class="lid">{lesson.id}</span> {lesson.title}</h2>
-      <h3>Pass target</h3>
-      <p>{passText(lesson.pass_criteria)}</p>
-      {material.length ? <><h3>Material</h3><ul>{material.map(m => <li>{m}</li>)}</ul></> : null}
-      {lesson.prereqs.length ? <><h3>Comes after</h3><p>{lesson.prereqs.map((p, i) => <>{i ? ', ' : ''}<a href={`#/lesson/${p}`}>{p}</a></>)}</p></> : null}
-      <p class="muted">Lesson text and attempts aren't built yet (M3 onward).</p>
-    </article>
-  );
-}
-
 export function Path({ cat, selected }: { cat: Catalog; selected?: string }) {
   const lesson = cat.lessons.find(l => l.id === selected);
+  const states = computeStates(cat.lessons, useStore(progress).lp);
   return (
     <div class={'page path' + (lesson ? ' has-sel' : '')}>
       <div class="pathlist">
@@ -41,14 +32,14 @@ export function Path({ cat, selected }: { cat: Catalog; selected?: string }) {
             <h2>{t.name}</h2>
             <ul class="list">
               {cat.lessons.filter(l => l.track === t.id).map(l => (
-                <li class={l.id === selected ? 'sel' : ''}><a href={`#/lesson/${l.id}`} data-lesson={l.id}><span class="lid">{l.id}</span> {l.title}</a></li>
+                <li class={`st-${states[l.id]}` + (l.id === selected ? ' sel' : '')}><a href={`#/lesson/${l.id}`} data-lesson={l.id}><i class="sticon" aria-label={STATE_TEXT[states[l.id]]}>{{ locked: '🔒', available: '○', in_progress: '◐', passed: '✓' }[states[l.id]]}</i><span class="lid">{l.id}</span> {l.title}</a></li>
               ))}
             </ul>
           </section>
         ))}
       </div>
       <div class="pathdetail">
-        {lesson ? <><a class="back-narrow" href="#/path">← All lessons</a><LessonDetail cat={cat} lesson={lesson} /></>
+        {lesson ? <><a class="back-narrow" href="#/path">← All lessons</a><LessonView key={lesson.id} cat={cat} lesson={lesson} /></>
           : <p class="muted hint">{selected ? `No lesson called ${selected}.` : 'Pick a lesson.'}</p>}
       </div>
     </div>

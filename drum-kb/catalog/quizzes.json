@@ -3,7 +3,7 @@
   "id": "Q_voices",
   "lesson": "F.03",
   "type": "generated",
-  "prompt": "Which drum or cymbal is this?",
+  "prompt": "Read the grid.",
   "params": {
    "voices": [
     "kick",
@@ -25,7 +25,7 @@
   "id": "Q_counting",
   "lesson": "F.04",
   "type": "generated",
-  "prompt": "Where in the count does this hit land?",
+  "prompt": "Which count is highlighted?",
   "params": {
    "subdivisions": [
     8,

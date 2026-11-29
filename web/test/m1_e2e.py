@@ -27,7 +27,7 @@ with sync_playwright() as p:
         page.set_viewport_size({'width': width, 'height': 820})
         page.goto(URL + '#/path'); page.wait_for_selector('[data-lesson]')
         assert page.locator('[data-lesson]').count() == 39, width
-        page.click('[data-lesson="T.04"]'); page.wait_for_selector('text=Pass target')
+        page.click('[data-lesson="T.04"]'); page.wait_for_selector('h3:has-text("Pass target")')
         assert page.is_visible('.pathlist') == (width >= 600), width
         for route in ('today', 'path', 'lesson/G.07', 'songs', 'tools', 'progress', 'settings'):
             page.goto(URL + '#/' + route); page.wait_for_selector('.page')

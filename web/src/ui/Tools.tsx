@@ -5,10 +5,9 @@ import { metro, setMetro, startMetronome, stopMetronome, tapTempo, volume, mic, 
 import { METERS, beatsPerBar, type Meter } from '../audio/beats';
 import { midi, connectMidi, setLearning, resetMap } from '../midi/midi';
 import { onHit } from '../hits';
+import { VOICE_NAMES } from '../names';
 import { calibrate, calState, cancelCalibration, loadCalibration, bands } from '../grading/calrun';
 import { bandsFrom, DEFAULT_BANDS, posture, type Calibration } from '../grading/calibrate';
-
-export const VOICE_NAMES: Record<string, string> = { kick: 'Kick', snare: 'Snare', rim: 'Rim', hh_closed: 'Hi-hat closed', hh_open: 'Hi-hat open', hh_pedal: 'Hi-hat pedal', tom_high: 'High tom', tom_mid: 'Mid tom', tom_floor: 'Floor tom', crash: 'Crash', ride: 'Ride', ride_bell: 'Ride bell', pad: 'Pad', unmapped: 'Not mapped' };
 
 export function Stepper({ label, value, step = 2, min = 30, max = 250, onChange }: { label: string; value: number; step?: number; min?: number; max?: number; onChange: (v: number) => void }) {
   const clamp = (v: number) => Math.max(min, Math.min(max, v));

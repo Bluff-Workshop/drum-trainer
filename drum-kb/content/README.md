@@ -1,1 +1,1 @@
-Lesson text goes here as `{lesson}.md`. Not written yet. Token format: `../06-app-spec.md` §8.
+One file per lesson, `{lesson}.md`: short markdown plus embed tokens (`../06-app-spec.md` §8).
