@@ -33,6 +33,7 @@ Sibling project: `Bluff-Workshop/guitar-trainer`. Reuse its proven patterns (db 
 - **Public repo and site:** no lyrics, melodies, transcribed drum parts from recordings, copied lessons or method-book pages, personal names, church identifiers, or secrets. Song data is facts only.
 - **Timing:** clicks are scheduled on the AudioContext clock, never by timers. MIDI and mic hits are converted to that same clock before grading.
 - **Never fake a grade.** If the input can't measure something (hand sticking on one pad, drum identity through the mic), say so and use self-check or assisted.
+- **No session links:** never put `Claude-Session:` trailers or `claude.ai/code/session_...` URLs in commit messages, pull request descriptions, comments or files.
 - **Kits differ:** never hard-code a MIDI note map; defaults come from `voices.json`, the player's learned map wins.
 - **Foldable:** a fold is a resize. The audio and MIDI engines live outside UI components.
 
