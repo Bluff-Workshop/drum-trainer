@@ -42,6 +42,7 @@ export function Attempt({ cat, lesson }: { cat: Catalog; lesson: Lesson }) {
 
   const save = (o: Outcome) => {
     const assisted = o.source === 'mic';
+    setNote('Saving…'); // also hides the confirm buttons, so one result can't be counted twice
     void recordAttempt(lesson, { met: o.verdict.met, atTarget: o.bpm >= o.target, great: !assisted && o.verdict.great, score: o.verdict.score, mode: assisted ? 'assisted' : 'auto' },
       { bpm: o.bpm, source: o.source, matched: o.grade.matched, expected: o.grade.expected, extras: o.grade.extras, mean_ms: Math.round(o.grade.meanMs), mean_abs_ms: Math.round(o.grade.meanAbsMs) },
       o.ladder ? o.verdict : undefined).then((e: Event) => { setNote(EVENT_TEXT[e] || 'Saved.'); setChoice(null); });
