@@ -1,0 +1,73 @@
+/* Themes: Walnut & Cream (light, default) and the original dark. Every color is a variable; Settings → Appearance
+   sets <html data-theme="light|dark"> (theme.ts, theme-init.js). Spec: shared with guitar-trainer. */
+@font-face { font-family:'Fraunces Variable'; font-style:normal; font-display:swap; font-weight:100 900; src:url(./fonts/fraunces-latin-wght-normal.woff2) format('woff2-variations'); }
+@font-face { font-family:'Inter Variable'; font-style:normal; font-display:swap; font-weight:100 900; src:url(./fonts/inter-latin-wght-normal.woff2) format('woff2-variations'); }
+:root { color-scheme:light; --bg:#F6EFE4; --card:#FFFBF4; --card2:#F1E7D6; --line:#E4D8C5; --ink:#2B1E14; --muted:#6E5D4B; --accent:#A8481D; --ok:#2F6B4F; --bad:#B3261E; --on-accent:#fff; --on-ok:#fff; --accent-rgb:168 72 29; --ok-rgb:47 107 79; --bad-rgb:179 38 30; --wash:.12; --ring:.4; --shadow:rgba(43,30,20,.22); --nav-bg:rgba(255,251,244,.97); --btn-bg:#FFFBF4; --btn-line:#D5C5AB; --field-bg:#FFFBF4; --finger-ink:#F6EFE4; --tab-bg:#3A2416; --tab-ink:#F6EFE4; --sky-a:#3A2416; --sky-b:#4A2F1D; --drop-bg:#F0C48E; --drop-ink:#2B1E14; --metro-bg:#2B1E14; --metro-line:#5A4630; --metro-dot:#5A4630; --metro-dot-on:#F0C48E; --bar-bg:#2B1E14; --bar-ink:#F6EFE4; --bar-sub:#F0C48E; --bar-muted:#E8D9C3; --bar-ok:#8FD0A8; --walnut:#3A2416; --cream:#F6EFE4; --sand:#F0C48E; --display:'Fraunces Variable',Georgia,serif; --navw:92px; }
+:root[data-theme="dark"] { color-scheme:dark; --bg:#14161a; --card:#1d2026; --card2:#23272f; --line:#2f343d; --ink:#e9ebef; --muted:#8e95a1; --accent:#e8a33d; --ok:#4cc38a; --bad:#ef6461; --on-accent:#1a1300; --on-ok:#06210f; --accent-rgb:232 163 61; --ok-rgb:76 195 138; --bad-rgb:239 100 97; --wash:.24; --ring:.55; --shadow:rgba(0,0,0,.4); --nav-bg:rgba(20,22,26,.97); --btn-bg:#2a2f38; --btn-line:#3a404b; --field-bg:#15171b; --finger-ink:#14161a; --tab-bg:#15171b; --tab-ink:#e9ebef; --sky-a:#171a20; --sky-b:#1d2026; --drop-bg:#e8a33d; --drop-ink:#1a1300; --metro-bg:#2a2f38; --metro-line:#3a404b; --metro-dot:#2f343d; --metro-dot-on:#e8a33d; --bar-bg:#262b33; --bar-ink:#e9ebef; --bar-sub:#e8a33d; --bar-muted:#8e95a1; --bar-ok:#4cc38a; }
+* { box-sizing:border-box; }
+html, body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.45 'Inter Variable',system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; -webkit-tap-highlight-color:transparent; }
+a { color:var(--accent); text-decoration:none; }
+h1 { font-size:24px; margin:4px 0 12px; } h2 { font-size:16px; margin:0 0 8px; } h3 { font-size:14px; margin:14px 0 6px; color:var(--muted); text-transform:uppercase; letter-spacing:.06em; }
+p { margin:6px 0; } small, .muted { color:var(--muted); } .error { color:var(--bad); }
+button, .btn, select, input[type=search], input[type=number] { font:inherit; color:var(--ink); background:var(--btn-bg); border:1px solid var(--btn-line); border-radius:14px; padding:10px 14px; min-height:44px; }
+button, .btn { cursor:pointer; display:inline-flex; align-items:center; gap:6px; }
+button.primary { border-radius:16px; background:var(--accent); border-color:var(--accent); color:var(--on-accent); font-weight:600; }
+button.sel, .btn.sel { border-color:var(--accent); color:var(--accent); }
+button.small { min-height:36px; padding:6px 10px; }
+button.round { width:56px; height:56px; border-radius:50%; justify-content:center; font-size:26px; padding:0; }
+button.chip { border-radius:999px; }
+button.chip.ghost { background:transparent; }
+input[type=search] { width:100%; margin:6px 0 10px; }
+input[type=range] { width:100%; accent-color:var(--accent); }
+.row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin:8px 0; } .row.center { justify-content:center; } .row.between { justify-content:space-between; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:14px 16px; margin-bottom:12px; }
+.note { background:var(--card2); border:1px solid var(--line); padding:8px 12px; border-radius:10px; }
+.field { display:flex; flex-direction:column; gap:4px; } .field.inline { flex-direction:row; align-items:center; gap:8px; } .field small { font-size:13px; }
+ul.list { list-style:none; margin:0; padding:0; } ul.list li { border-bottom:1px solid var(--line); } ul.list li:last-child { border-bottom:0; }
+ul.list a, ul.list li > span, ul.list li > b { display:block; padding:10px 2px; color:var(--ink); }
+ul.list small { display:block; color:var(--muted); font-size:13px; }
+ul.list li.sel a { color:var(--accent); }
+.lid { color:var(--accent); font-variant-numeric:tabular-nums; }
+.crumbs { font-size:14px; color:var(--muted); }
+
+/* shell: bottom nav on the cover screen, side rail when unfolded */
+.shell { min-height:100vh; }
+.nav { position:fixed; z-index:10; left:0; right:0; bottom:0; display:flex; background:var(--nav-bg); border-top:1px solid var(--line); padding-bottom:env(safe-area-inset-bottom); }
+.nav .brand { display:none; }
+.nav a { flex:1 1 0; min-width:0; min-height:56px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; padding:6px 0; color:var(--muted); font-size:12.5px; }
+.nav a i { font-style:normal; font-size:24px; line-height:32px; width:56px; height:32px; text-align:center; border-radius:16px; transition:background .12s; }
+.nav a.on { color:var(--accent); font-weight:700; } .nav a.on i { background:rgb(var(--accent-rgb) / var(--wash)); box-shadow:inset 0 0 0 1px rgb(var(--accent-rgb) / var(--ring)); }
+.nav a:focus-visible { outline:2px solid var(--accent); outline-offset:-2px; }
+.nav a.railonly { display:none; }
+/* header: brand + Progress/Settings buttons on every screen */
+.topbar { display:flex; align-items:center; justify-content:flex-end; gap:6px; margin:0 0 4px; }
+.topbar .brand { margin-right:auto; font-weight:700; font-size:14px; color:var(--muted); } .topbar .brand span { color:var(--accent); margin-left:2px; }
+.headbtn { display:inline-flex; align-items:center; justify-content:center; min-width:48px; min-height:48px; border-radius:24px; font-size:22px; color:var(--ink); background:var(--card); border:1px solid var(--line); }
+.headbtn.on { background:rgb(var(--accent-rgb) / var(--wash)); border-color:var(--accent); }
+.headbtn:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.main { padding:14px 14px calc(96px + env(safe-area-inset-bottom)); max-width:1300px; margin:0 auto; }
+.page .two { display:block; }
+@media (min-width:600px) {
+  .nav { top:0; right:auto; width:var(--navw); flex-direction:column; border-top:0; border-right:1px solid var(--line); padding:10px 0 calc(10px + env(safe-area-inset-bottom)); overflow-y:auto; }
+  .nav .brand { display:block; text-align:center; font-weight:700; font-size:13px; padding:6px 4px 14px; } .nav .brand span { display:block; color:var(--accent); }
+  .nav a { flex:none; padding:8px 0; } .nav a.railonly { display:flex; }
+  .topbar .brand { visibility:hidden; } /* the rail shows the brand */
+  .main { margin-left:var(--navw); padding:18px 22px 40px; }
+  .page .two { display:grid; grid-template-columns:1fr 1fr; gap:14px; align-items:start; }
+  .hide-narrow { display:block !important; }
+  .tools .tabs a[href="#/tools/metronome"] { display:none; } /* tuner and metronome sit side by side here */
+}
+@media (max-width:599px) { .hide-narrow { display:none; } }
+
+
+/* path: list, then the picked lesson; side by side when unfolded */
+.pathdetail .hint { display:none; }
+@media (max-width:599px) { .path.has-sel .pathlist { display:none; } }
+@media (min-width:600px) {
+  .back-narrow { display:none; }
+  .path { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:16px; align-items:start; }
+  .pathdetail { position:sticky; top:10px; max-height:calc(100vh - 20px); overflow:auto; }
+  .pathdetail .hint { display:block; margin-top:60px; text-align:center; }
+}
+.updatebanner { display:flex; align-items:center; justify-content:space-between; gap:10px; background:var(--card2); border:1px solid var(--accent); border-radius:14px; padding:8px 12px; margin-bottom:12px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration:.01ms !important; animation-duration:.01ms !important; scroll-behavior:auto !important; } }
