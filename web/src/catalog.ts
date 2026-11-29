@@ -19,10 +19,16 @@ export interface Song {
   sections: { name: string; groove?: string; energy?: number }[]; songselect: string | null; meta_source: string | null;
   weekly_pool: boolean; practice_for: string[]; reviewed: boolean;
 }
+export interface Level {
+  n: number; name: string; bpm: number | null; window_ms: number; target_bonus: number; bars?: number; window_end_ms?: number;
+  pattern?: { meter: string; subdivision: number; bars: number; lanes: Record<string, string> };
+  pattern_id?: string; fill_id?: string; rhythms?: string[]; subdivision?: number; audible?: string; voices?: string[] | null;
+}
+export interface Game { id: string; name: string; blurb: string; unlock_lesson: string; input: string[]; levels: Level[] }
 export interface Catalog {
   tracks: Track[]; lessons: Lesson[]; rudiments: Rudiment[]; grooves: Pattern[]; fills: Pattern[];
   songs: Song[]; voices: Record<string, { limb: 'hand' | 'foot'; notes: number[] }>;
-  quizzes: { id: string; lesson: string }[]; games: { id: string; name: string; unlock_lesson: string }[];
+  quizzes: { id: string; lesson: string }[]; games: Game[];
 }
 export const FILES: Record<keyof Catalog, string> = {
   tracks: 'tracks', lessons: 'lessons', rudiments: 'rudiments', grooves: 'grooves', fills: 'fills',

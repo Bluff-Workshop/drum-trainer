@@ -11,10 +11,11 @@ import { Stepper } from './Tools';
 
 /** The player's saved arrangement for a song, else the default one. */
 export function useForm(song: Song): [Form | null, (f: Form) => void, () => void] {
-  const [form, setForm] = useState<Form | null>(null);
-  useEffect(() => { db.get<{ v: Form }>('kv', `form:${song.id}`).then(r => setForm(r?.v ?? defaultForm(song))).catch(() => setForm(defaultForm(song))); }, [song.id]);
-  const save = (f: Form) => { setForm(f); db.put('kv', { key: `form:${song.id}`, v: f }).catch(saveFailed); };
-  return [form, save, () => save(defaultForm(song))];
+  // Kept with its song id, so a newly picked song never shows (or plays) the previous one's form.
+  const [held, setForm] = useState<{ id: string; f: Form } | null>(null);
+  useEffect(() => { const id = song.id, got = (f: Form) => setForm({ id, f }); db.get<{ v: Form }>('kv', `form:${id}`).then(r => got(r?.v ?? defaultForm(song))).catch(() => got(defaultForm(song))); }, [song.id]);
+  const save = (f: Form) => { setForm({ id: song.id, f }); db.put('kv', { key: `form:${song.id}`, v: f }).catch(saveFailed); };
+  return [held?.id === song.id ? held.f : null, save, () => save(defaultForm(song))];
 }
 /** Extra clicks that warn of a section change: the last bar before it gets an off-beat double. */
 export function cueClicks(form: Form) {

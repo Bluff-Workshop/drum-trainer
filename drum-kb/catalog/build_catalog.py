@@ -203,6 +203,60 @@ GAMES = [
     {"id": "G_song_run", "name": "Song Run", "blurb": "Play a whole song's form at tempo.", "unlock_lesson": "W.03", "input": ["midi"]},
 ]
 
+# ---- Arcade levels. Our own patterns. window_ms is the full-credit window; Pad Echo rhythms are one 4/4 bar each.
+def lv(n, name, bpm, window_ms, **more):
+    return {"n": n, "name": name, "bpm": bpm, "window_ms": window_ms, "target_bonus": 1.5, **more}
+
+def line(subdivision, lane, meter="4/4", bars=1, **extra):
+    lanes = {"snare": lane.replace(" ", ""), **{k: v.replace(" ", "") for k, v in extra.items()}}
+    return {"meter": meter, "subdivision": subdivision, "bars": bars, "lanes": lanes}
+
+LEVELS = {
+    "G_pocket": [
+        lv(1, "Quarters", 70, 60, bars=8, pattern=line(4, "xxxx")),
+        lv(2, "Eighths", 76, 45, bars=8, pattern=line(8, "xxxxxxxx")),
+        lv(3, "Sixteenths", 76, 35, bars=8, pattern=line(16, "xxxx" * 4)),
+        lv(4, "Slow and tight", 60, 25, bars=8, pattern=line(8, "xxxxxxxx")),
+    ],
+    "G_vanishing_click": [
+        lv(1, "One bar gone", 76, 60, audible="11101110", pattern=line(4, "xxxx")),
+        lv(2, "Two bars gone", 76, 50, audible="11001100", pattern=line(4, "xxxx")),
+        lv(3, "Longer and longer", 72, 45, audible="110110001000", pattern=line(4, "xxxx")),
+        lv(4, "Mostly silence", 72, 40, audible="100010000000", pattern=line(4, "xxxx")),
+    ],
+    "G_pad_echo": [
+        lv(1, "Simple calls", 70, 90, subdivision=8, rhythms=["x.x.x.x.", "x.xxx.x.", "xx.xxx.."]),
+        lv(2, "Offbeats", 76, 75, subdivision=8, rhythms=["x..xx.x.", ".x.xx.x.", "x.x..xx.", "xx.x.x.x"]),
+        lv(3, "Sixteenths", 70, 60, subdivision=16, rhythms=["x...xxxxx...x...", "x.xxx...x.xxx...", "xx..xx..x.x.x...", "x...x.xxxx..x..."]),
+        lv(4, "Syncopation", 76, 50, subdivision=16, rhythms=["x..x..x...x.x...", ".x..x..xx..x....", "x.x..x.x..x.xx..", "x..xx..x.xx.x..."]),
+    ],
+    "G_groove_lock": [
+        lv(1, "Eighth rock", 80, 60, bars=8, window_end_ms=40, pattern_id="GR_eighth_rock"),
+        lv(2, "The push", 76, 50, bars=8, window_end_ms=35, pattern_id="GR_push_kick"),
+        lv(3, "Ride chorus", 76, 45, bars=8, window_end_ms=30, pattern_id="GR_ride_chorus"),
+        lv(4, "Sixteenth hats", 72, 40, bars=8, window_end_ms=25, pattern_id="GR_sixteenth"),
+    ],
+    "G_fill_and_land": [
+        lv(1, "One beat", 76, 60, bars=8, fill_id="FL_beat4_snare"),
+        lv(2, "Two beats", 76, 55, bars=8, fill_id="FL_two_beat_toms"),
+        lv(3, "Full bar", 72, 50, bars=8, fill_id="FL_full_bar"),
+        lv(4, "In six", 58, 50, bars=8, fill_id="FL_six_eight"),
+    ],
+    "G_velocity": [
+        lv(1, "Three steps", 70, 70, bars=8, pattern=line(8, "gggggggg gggggggg xxxxxxxx XXXXXXXX", bars=4)),
+        lv(2, "Accent and ghost", 76, 60, bars=8, pattern=line(8, "XgxgXgxg XggXggXg", bars=2)),
+        lv(3, "Backbeat pocket", 76, 50, bars=8, pattern=line(16, "....X..g.g..X..g", kick="x.........x.....")),
+        lv(4, "Swell and fall", 72, 45, bars=8, pattern=line(16, "gggggggg xxxxxxxx XXXXXXXX xxxxgggg", bars=2)),
+    ],
+    "G_song_run": [
+        lv(1, "Kick and backbeat", None, 60, voices=["kick", "snare", "rim"]),
+        lv(2, "Whole kit", None, 50, voices=None),
+        lv(3, "Tight", None, 35, voices=None),
+    ],
+}
+for g in GAMES:
+    g["levels"] = LEVELS.get(g["id"], [])
+
 # ---------------- checks ----------------
 SYMBOLS = set("xXg.")
 def beats(meter):
@@ -270,6 +324,22 @@ def check_all():
         check(q["lesson"] in by_id, f"{q['id']}: unknown lesson")
     for g in GAMES:
         check(g["unlock_lesson"] in by_id, f"{g['id']}: unknown lesson")
+        check([x["n"] for x in g["levels"]] == list(range(1, len(g["levels"]) + 1)) and g["levels"], f"{g['id']}: levels missing or misnumbered")
+        for x in g["levels"]:
+            tag = f"{g['id']} L{x['n']}"
+            check(0 < x["window_ms"] <= 150 and 0 < x.get("window_end_ms", x["window_ms"]) <= x["window_ms"], f"{tag}: bad window")
+            check(x["bpm"] is None if g["id"] == "G_song_run" else 40 <= x["bpm"] <= 200, f"{tag}: bad bpm")
+            if "pattern" in x:
+                check_pattern({"id": tag, **x["pattern"]})
+                bars = len(x["audible"]) if "audible" in x else x["bars"]
+                check(bars % x["pattern"]["bars"] == 0, f"{tag}: bars don't fit the pattern")
+            if "audible" in x:
+                check(set(x["audible"]) <= {"0", "1"} and x["audible"].startswith("1"), f"{tag}: bad audible bars")
+            if "pattern_id" in x: check(x["pattern_id"] in patterns, f"{tag}: unknown pattern")
+            if "fill_id" in x: check(x["fill_id"] in {f["id"] for f in FILLS}, f"{tag}: unknown fill")
+            for r in x.get("rhythms", []):
+                check(len(r) == x["subdivision"] and set(r) <= {"x", "."} and "x" in r, f"{tag}: bad rhythm {r}")
+            for v in x.get("voices") or []: check(v in VOICES, f"{tag}: unknown voice {v}")
 
 def main():
     out = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ".")
