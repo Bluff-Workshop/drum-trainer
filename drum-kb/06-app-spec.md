@@ -52,6 +52,13 @@ Same as guitar-trainer unless noted:
 
 Slots match within half a slot. Expected notes with no hit are misses. Graders only compare against the expected pattern.
 
+Built (figures marked provisional until tried on the kit):
+- `timing` and `gap_click` also need 90% of notes, counting extra hits against (provisional). Gap-click lessons are played as quarter notes.
+- `groove`: each voice and the whole pattern must reach `note_accuracy`. A hi-hat foot is ignored when the pattern has no hat-pedal part.
+- Lessons with several grooves grade the last one that shares the first one's meter. Fill lessons play groove bars into the fill in a four-bar phrase; beat 1 after a fill may land on the crash. `dynamics` fill lessons loop the fill alone.
+- `dynamics` grades only the voices whose part uses accents or ghosts.
+- Pad-mic results are assisted: the player chooses whether to count them, and they never test out a lesson.
+
 ## 7. Audio engine
 One AudioContext created on the first tap; look-ahead click scheduler; synthesized click and drum voices; capture worklet with frame stamps. Module-level singletons for audio and MIDI.
 

@@ -6,6 +6,9 @@ import { METERS, beatsPerBar, type Meter } from '../audio/beats';
 import { midi, connectMidi, setLearning, resetMap } from '../midi/midi';
 import { onHit } from '../hits';
 import { VOICE_NAMES } from '../names';
+import { Grid } from './Grid';
+import { playing, playNotes, stopPlayback } from '../playback';
+import { patternNotes } from '../grading/pattern';
 import { calibrate, calState, cancelCalibration, loadCalibration, bands } from '../grading/calrun';
 import { bandsFrom, DEFAULT_BANDS, posture, type Calibration } from '../grading/calibrate';
 
@@ -129,11 +132,29 @@ function MicCard() {
   );
 }
 
+function GroovePlayer({ cat }: { cat: Catalog }) {
+  const all = [...cat.grooves, ...cat.fills];
+  const [id, setId] = useState(all[0].id);
+  const p = all.find(x => x.id === id)!;
+  const [bpm, setBpm] = useState(p.bpm);
+  const on = useStore(playing).id === 'player';
+  const change = (next: string, tempo: number) => { stopPlayback(); setId(next); setBpm(tempo); };
+  return (
+    <div class="card">
+      <h2>Groove player</h2>
+      <label class="field">Pattern<select value={id} onChange={e => { const v = e.currentTarget.value; change(v, all.find(x => x.id === v)!.bpm); }}>{all.map(x => <option value={x.id}>{x.name}</option>)}</select></label>
+      <Grid p={p} />
+      <Stepper label="BPM" value={bpm} onChange={v => change(id, v)} />
+      <div class="row center"><button class="primary" onClick={() => playNotes('player', patternNotes(p, p.bars * 32), bpm)}>{on ? 'Stop' : 'Loop it'}</button></div>
+    </div>
+  );
+}
+
 export function Tools({ cat }: { cat: Catalog }) {
   return (
     <div class="page">
       <h1>Tools</h1>
-      <div class="two"><div><Metronome /><CalibrationCard /><MicCard /></div><div><KitCard cat={cat} /><VelocityCard />
+      <div class="two"><div><Metronome /><GroovePlayer cat={cat} /><CalibrationCard /><MicCard /></div><div><KitCard cat={cat} /><VelocityCard />
         <div class="card"><h2>Sounds</h2><div class="row">{Object.keys(cat.voices).map(v => <button class="small" onClick={() => drum(v, audioContext().currentTime + 0.01)}>{VOICE_NAMES[v]}</button>)}</div></div>
         <div class="card"><h2>Raw test page</h2><p><a href="./m0/">Open the kit and pad test</a> <span class="muted">(needs a connection)</span></p></div>
       </div></div>

@@ -6,6 +6,7 @@ import { setVoices } from './midi/midi';
 import { saveStatus } from './store';
 import { loadProgress } from './progressStore';
 import { stopPlayback } from './playback';
+import { run, cancelRun } from './grading/run';
 import { useStore } from './store';
 import { update, applyUpdate } from './update';
 
@@ -42,6 +43,8 @@ export function App() {
   const upd = useStore(update);
   const save = useStore(saveStatus);
   useEffect(() => stopPlayback, [location.hash]);
+  // Leaving the screen that owns a run ends it; folding doesn't change the screen.
+  useEffect(() => { const f = () => { const o = run.get().owner; if (o && !location.hash.includes(o)) cancelRun(); }; addEventListener('hashchange', f); return () => removeEventListener('hashchange', f); }, []);
   useEffect(() => { void loadProgress(); loadCatalog().then(c => { setVoices(c.voices); setCat(c); }).catch(e => setErr(String(e))); }, []);
   const [, route = 'today', arg] = hash.split('/');
   const active = route === 'lesson' ? 'path' : NAV.some(n => n.route === route) ? route : 'today';

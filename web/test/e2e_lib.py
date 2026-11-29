@@ -22,3 +22,17 @@ def watch(page):
     page.on('pageerror', lambda e: errors.append(str(e)))
     page.on('console', lambda m: errors.append(m.text) if m.type == 'error' else None)
     return errors
+
+def seed(page, passed=(), calibrate=('midi', 'mic')):
+    """Mark lessons passed once and save zero-offset calibrations, straight into the app's database."""
+    page.evaluate('''([passed, cals]) => new Promise((res, rej) => {
+      const open = indexedDB.open('drum-trainer'); open.onerror = () => rej(open.error);
+      open.onsuccess = () => { const db = open.result, t = db.transaction(['lesson_progress', 'calibration'], 'readwrite');
+        for (const id of passed) t.objectStore('lesson_progress').put({ lesson_id: id, state: 'passed', first_pass_day: '2026-01-01', passed_day: '2026-01-02', review_index: 4, mastered: true, updated_at: 0 });
+        for (const s of cals) for (const p of ['folded', 'unfolded']) t.objectStore('calibration').put({ key: s + '|' + p, offset_ms: 0, spread_ms: 0, hits: 16, measured_at: 0 });
+        t.oncomplete = () => { db.close(); res(); }; };
+    })''', [list(passed), list(calibrate)])
+
+# Plays the current run's notes on the simulated input, `late` seconds late.
+PLAY = '''([late, voice]) => { const r = window.__dtRun, vel = {ghost: 20, normal: 75, accent: 120};
+  for (const n of window.__dtNotes) window.__dtHit({source: r.source, voice: voice || n.voice, velocity: vel[n.level], t: r.t0 + n.beat * r.beat + r.offset + late}); }'''
