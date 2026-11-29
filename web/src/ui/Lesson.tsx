@@ -5,6 +5,7 @@ import { progress, recordAttempt, doneToday } from '../progressStore';
 import { useStore } from '../store';
 import { useState } from 'preact/hooks';
 import { Content } from './Content';
+import { Attempt } from './Attempt';
 
 export const STATE_TEXT: Record<State, string> = { locked: 'Locked', available: 'Open', in_progress: 'In progress', passed: 'Passed' };
 
@@ -27,7 +28,7 @@ export function LessonView({ cat, lesson }: { cat: Catalog; lesson: Lesson }) {
         {!open ? <p>Locked. First pass: {waiting.map((l, i) => <>{i ? ', ' : ''}<a href={`#/lesson/${l.id}`}>{l.id} {l.title}</a></>)}</p>
           : lesson.pass_criteria.type === 'self_check' ? <SelfCheck key={lesson.id} lesson={lesson} />
           : lesson.pass_criteria.type === 'quiz' ? <p class="muted">Take the quiz below.</p>
-          : <p class="muted">Graded attempts arrive with the graders (next stages).</p>}
+          : <Attempt key={lesson.id} cat={cat} lesson={lesson} />}
       </div>
       <Content cat={cat} lesson={lesson} open={open} />
     </article>

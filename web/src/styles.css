@@ -91,3 +91,11 @@ table.grid tr.counts td { border:0; color:var(--muted); font-weight:500; }
 .md h3 { color:var(--ink); text-transform:none; letter-spacing:0; font-size:17px; margin:18px 0 6px; }
 .sticon { display:inline-block; width:1.5em; font-style:normal; text-align:center; }
 .path > * { min-width:0; } table.grid th { width:4.8em; } table.grid td { overflow:hidden; font-size:12px; padding-left:0; padding-right:0; }
+
+.wide { width:100%; } .live { font-size:22px; font-weight:700; text-align:center; margin:8px 0; font-variant-numeric:tabular-nums; }
+select { font:inherit; padding:8px; border-radius:10px; border:1px solid var(--line); background:var(--card2); color:var(--ink); }
+/* Tabletop: grid above the hinge, controls below it. Untested on the device. */
+@media (vertical-viewport-segments: 2) {
+  .runner .runtop { position:fixed; z-index:20; inset:0 0 auto 0; height:env(viewport-segment-height 0 0, 50vh); overflow:auto; background:var(--bg); padding:12px; }
+  .runner .runbottom { position:fixed; z-index:20; inset:env(viewport-segment-top 0 1, 50vh) 0 0 0; background:var(--bg); padding:12px; display:flex; flex-direction:column; justify-content:center; }
+}
