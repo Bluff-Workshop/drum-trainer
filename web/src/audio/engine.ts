@@ -72,15 +72,15 @@ export interface Ev { t: number; play: () => void }
 /** Play events (sorted by t) as their time approaches. Returns a stop function. */
 export function schedule(events: Ev[]): () => void {
   const c = audioContext(); let i = 0;
-  const pump = () => { while (i < events.length && events[i].t < c.currentTime + 0.2) events[i++].play(); if (i >= events.length) clearInterval(timer); };
+  const pump = () => { while (i < events.length && events[i].t < c.currentTime + 0.2) { const ev = events[i++]; if (ev.t > c.currentTime - 0.1) ev.play(); } if (i >= events.length) clearInterval(timer); };
   const timer = setInterval(pump, 40); pump();
   return () => { clearInterval(timer); i = events.length; };
 }
 
 // ---------- metronome ----------
-export interface MetroState { running: boolean; bpm: number; meter: Meter; sub: number; gap: Gap | null; beat: number; bar: number; muted: boolean }
-const saved = persisted<{ bpm: number; meter: Meter; sub: number }>('dt_metro', { bpm: 80, meter: '4/4', sub: 1 });
-export const metro = new Store<MetroState>({ running: false, ...saved.get(), gap: null, beat: -1, bar: 0, muted: false });
+export interface MetroState { running: boolean; bpm: number; meter: Meter; sub: number; accents: number[]; gap: Gap | null; beat: number; bar: number; muted: boolean }
+const saved = persisted<{ bpm: number; meter: Meter; sub: number; accents?: number[] }>('dt_metro', { bpm: 80, meter: '4/4', sub: 1 });
+export const metro = new Store<MetroState>({ running: false, accents: [0], ...saved.get(), gap: null, beat: -1, bar: 0, muted: false });
 let timer: number | null = null, raf = 0, nextT = 0, tick = 0;
 const seen: { t: number; beat: number; bar: number; muted: boolean }[] = [];
 function pumpMetro() {
@@ -88,7 +88,7 @@ function pumpMetro() {
   if (nextT < c.currentTime) { const missed = Math.ceil((c.currentTime - nextT) / step); tick += missed; nextT += missed * step; }
   while (nextT < c.currentTime + 0.15) {
     const inBar = tick % (beats * sub), bar = Math.floor(tick / (beats * sub)), muted = !barAudible(bar, s.gap);
-    if (!muted) click(nextT, inBar === 0 ? 0 : inBar % sub === 0 ? 1 : 2);
+    if (!muted) click(nextT, inBar % sub !== 0 ? 2 : s.accents.includes(inBar / sub) ? 0 : 1);
     if (inBar % sub === 0) seen.push({ t: nextT, beat: inBar / sub, bar, muted });
     tick++; nextT += step;
   }
@@ -117,11 +117,11 @@ export function stopMetronome() {
   if (metro.get().running) metro.set({ running: false, beat: -1, bar: 0, muted: false });
   keepAwake('metro', false);
 }
-export function setMetro(p: Partial<Pick<MetroState, 'bpm' | 'meter' | 'sub' | 'gap'>>) {
+export function setMetro(p: Partial<Pick<MetroState, 'bpm' | 'meter' | 'sub' | 'accents' | 'gap'>>) {
   if (p.bpm !== undefined) p = { ...p, bpm: Math.max(30, Math.min(250, Math.round(p.bpm))) };
   const restart = metro.get().running && ('meter' in p || 'sub' in p || 'gap' in p);
   const since = metroSince;
-  metro.set(p); const s = metro.get(); saved.set({ bpm: s.bpm, meter: s.meter, sub: s.sub });
+  metro.set(p); const s = metro.get(); saved.set({ bpm: s.bpm, meter: s.meter, sub: s.sub, accents: s.accents });
   if (restart) { metro.set({ running: false }); startMetronome(); metroSince = since; }
 }
 let taps: number[] = [];
