@@ -5,7 +5,7 @@ import { audioContext, schedule, click, silence, openMic, closeMic, keepAwake, s
 import { beatsPerBar, barAudible, type Gap } from '../audio/beats';
 import { connectMidi, midi } from '../midi/midi';
 import { onHit, type Hit } from '../hits';
-import { loadCalibration } from './calrun';
+import { loadCalibration, cancelCalibration } from './calrun';
 import { stopPlayback } from '../playback';
 import { SIM } from '../env';
 import { addActive } from '../progressStore';
@@ -34,7 +34,7 @@ export function cancelRun(why = '') {
   run.set({ ...idle, owner: why ? owner : '', error: why });
 }
 export async function startRun(spec: RunSpec): Promise<void> {
-  cancelRun(); stopMetronome(); stopPlayback();
+  cancelRun(); cancelCalibration(); stopMetronome(); stopPlayback();
   const mine = ++generation, fail = (error: string) => { if (mine === generation) run.set({ ...idle, owner: spec.owner, error }); };
   run.set({ ...idle, owner: spec.owner, phase: 'starting' });
   const c = audioContext();

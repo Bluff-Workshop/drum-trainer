@@ -55,7 +55,7 @@ export async function recordAttempt(lesson: Lesson, r: AttemptResult, metrics: R
   }
   const p = progress.get();
   progress.set({ lp: { ...p.lp, [lesson.id]: out.lp }, attempted: { ...p.attempted, [lesson.id]: true }, ...(next ? { ladders: { ...p.ladders, [lesson.id]: next } } : {}) });
-  if (r.met) noted.set({ day, ids: [...new Set([...doneToday(), lesson.id])] });
+  if (r.met && r.atTarget) noted.set({ day, ids: [...new Set([...doneToday(), lesson.id])] });
   void addActive(0);
   return out.event;
 }

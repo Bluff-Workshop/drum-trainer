@@ -6,10 +6,12 @@ import { PatternBlock, RudimentBlock } from './Grid';
 import { Quiz } from './Quiz';
 import { setMetro, startMetronome, stopMetronome, metro } from '../audio/engine';
 import { useStore } from '../store';
+import { run, busy } from '../grading/run';
 
 function MetroToken({ bpm }: { bpm: number }) {
   const m = useStore(metro);
-  return <div class="row"><button onClick={() => { if (m.running) stopMetronome(); else { setMetro({ bpm, meter: '4/4', gap: null }); startMetronome(); } }}>{m.running ? `■ Stop click (${m.bpm})` : `▶ Click at ${bpm} BPM`}</button><a href="#/tools">Metronome settings</a></div>;
+  useStore(run);
+  return <div class="row"><button disabled={busy()} onClick={() => { if (m.running) stopMetronome(); else { setMetro({ bpm, meter: '4/4', gap: null }); startMetronome(); } }}>{m.running ? `■ Stop click (${m.bpm})` : `▶ Click at ${bpm} BPM`}</button><a href="#/tools">Metronome settings</a></div>;
 }
 function render(b: Block, cat: Catalog, lesson: Lesson, open: boolean) {
   switch (b.type) {

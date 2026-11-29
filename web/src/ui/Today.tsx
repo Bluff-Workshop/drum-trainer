@@ -32,13 +32,14 @@ export function Today({ cat }: { cat: Catalog }) {
           <ol class="queue">
             {items.map(it => (
               <li data-kind={it.kind}>
-                <span><b>{it.lessonId && done.includes(it.lessonId) ? '✓ ' : ''}{it.title}</b><small>{it.why} · {it.minutes} min</small></span>
+                <span><b>{it.title}</b><small>{it.why} · {it.minutes} min</small></span>
                 {it.kind === 'warmup' ? <button class="small" onClick={() => { if (m.running) stopMetronome(); else { setMetro({ bpm: 70, meter: '4/4', gap: null }); startMetronome(); } }}>{m.running ? 'Stop click' : 'Start click'}</button>
                   : it.kind === 'song' ? <a class="btn small" href={`#/song/${it.songId}`}>Open</a>
                   : <button class="small" onClick={() => open(it.lessonId!)}>Open</button>}
               </li>
             ))}
           </ol>
+          {done.length ? <p class="okText">Done today: {done.map((id, i) => <>{i ? ', ' : ''}<a href={`#/lesson/${id}`}>{id}</a></>)}</p> : null}
           {items.length === 1 ? <p class="muted">{routine === 'pad' ? 'No pad lessons are open right now. They start after F.02.' : 'Nothing new is due. Play a song or an Arcade round.'}</p> : null}
         </div>
         {song ? <div class="card"><h2>Song of the week</h2><p><a href={`#/song/${song.id}`}><b>{song.title}</b></a><br /><small>{song.artist} · {song.bpm ? `${song.bpm} BPM` : 'tempo unknown'}{song.meter ? ` · ${song.meter}` : ''}</small></p><p class="muted">Changes every Monday.</p></div> : null}
