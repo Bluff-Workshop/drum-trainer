@@ -7,6 +7,72 @@
   "input": [
    "midi",
    "mic"
+  ],
+  "levels": [
+   {
+    "n": 1,
+    "name": "Quarters",
+    "bpm": 70,
+    "window_ms": 60,
+    "target_bonus": 1.5,
+    "bars": 8,
+    "pattern": {
+     "meter": "4/4",
+     "subdivision": 4,
+     "bars": 1,
+     "lanes": {
+      "snare": "xxxx"
+     }
+    }
+   },
+   {
+    "n": 2,
+    "name": "Eighths",
+    "bpm": 76,
+    "window_ms": 45,
+    "target_bonus": 1.5,
+    "bars": 8,
+    "pattern": {
+     "meter": "4/4",
+     "subdivision": 8,
+     "bars": 1,
+     "lanes": {
+      "snare": "xxxxxxxx"
+     }
+    }
+   },
+   {
+    "n": 3,
+    "name": "Sixteenths",
+    "bpm": 76,
+    "window_ms": 35,
+    "target_bonus": 1.5,
+    "bars": 8,
+    "pattern": {
+     "meter": "4/4",
+     "subdivision": 16,
+     "bars": 1,
+     "lanes": {
+      "snare": "xxxxxxxxxxxxxxxx"
+     }
+    }
+   },
+   {
+    "n": 4,
+    "name": "Slow and tight",
+    "bpm": 60,
+    "window_ms": 25,
+    "target_bonus": 1.5,
+    "bars": 8,
+    "pattern": {
+     "meter": "4/4",
+     "subdivision": 8,
+     "bars": 1,
+     "lanes": {
+      "snare": "xxxxxxxx"
+     }
+    }
+   }
   ]
  },
  {
@@ -17,6 +83,72 @@
   "input": [
    "midi",
    "mic"
+  ],
+  "levels": [
+   {
+    "n": 1,
+    "name": "One bar gone",
+    "bpm": 76,
+    "window_ms": 60,
+    "target_bonus": 1.5,
+    "audible": "11101110",
+    "pattern": {
+     "meter": "4/4",
+     "subdivision": 4,
+     "bars": 1,
+     "lanes": {
+      "snare": "xxxx"
+     }
+    }
+   },
+   {
+    "n": 2,
+    "name": "Two bars gone",
+    "bpm": 76,
+    "window_ms": 50,
+    "target_bonus": 1.5,
+    "audible": "11001100",
+    "pattern": {
+     "meter": "4/4",
+     "subdivision": 4,
+     "bars": 1,
+     "lanes": {
+      "snare": "xxxx"
+     }
+    }
+   },
+   {
+    "n": 3,
+    "name": "Longer and longer",
+    "bpm": 72,
+    "window_ms": 45,
+    "target_bonus": 1.5,
+    "audible": "110110001000",
+    "pattern": {
+     "meter": "4/4",
+     "subdivision": 4,
+     "bars": 1,
+     "lanes": {
+      "snare": "xxxx"
+     }
+    }
+   },
+   {
+    "n": 4,
+    "name": "Mostly silence",
+    "bpm": 72,
+    "window_ms": 40,
+    "target_bonus": 1.5,
+    "audible": "100010000000",
+    "pattern": {
+     "meter": "4/4",
+     "subdivision": 4,
+     "bars": 1,
+     "lanes": {
+      "snare": "xxxx"
+     }
+    }
+   }
   ]
  },
  {
@@ -28,6 +160,63 @@
    "midi",
    "mic",
    "tap"
+  ],
+  "levels": [
+   {
+    "n": 1,
+    "name": "Simple calls",
+    "bpm": 70,
+    "window_ms": 90,
+    "target_bonus": 1.5,
+    "subdivision": 8,
+    "rhythms": [
+     "x.x.x.x.",
+     "x.xxx.x.",
+     "xx.xxx.."
+    ]
+   },
+   {
+    "n": 2,
+    "name": "Offbeats",
+    "bpm": 76,
+    "window_ms": 75,
+    "target_bonus": 1.5,
+    "subdivision": 8,
+    "rhythms": [
+     "x..xx.x.",
+     ".x.xx.x.",
+     "x.x..xx.",
+     "xx.x.x.x"
+    ]
+   },
+   {
+    "n": 3,
+    "name": "Sixteenths",
+    "bpm": 70,
+    "window_ms": 60,
+    "target_bonus": 1.5,
+    "subdivision": 16,
+    "rhythms": [
+     "x...xxxxx...x...",
+     "x.xxx...x.xxx...",
+     "xx..xx..x.x.x...",
+     "x...x.xxxx..x..."
+    ]
+   },
+   {
+    "n": 4,
+    "name": "Syncopation",
+    "bpm": 76,
+    "window_ms": 50,
+    "target_bonus": 1.5,
+    "subdivision": 16,
+    "rhythms": [
+     "x..x..x...x.x...",
+     ".x..x..xx..x....",
+     "x.x..x.x..x.xx..",
+     "x..xx..x.xx.x..."
+    ]
+   }
   ]
  },
  {
@@ -37,6 +226,48 @@
   "unlock_lesson": "G.01",
   "input": [
    "midi"
+  ],
+  "levels": [
+   {
+    "n": 1,
+    "name": "Eighth rock",
+    "bpm": 80,
+    "window_ms": 60,
+    "target_bonus": 1.5,
+    "bars": 8,
+    "window_end_ms": 40,
+    "pattern_id": "GR_eighth_rock"
+   },
+   {
+    "n": 2,
+    "name": "The push",
+    "bpm": 76,
+    "window_ms": 50,
+    "target_bonus": 1.5,
+    "bars": 8,
+    "window_end_ms": 35,
+    "pattern_id": "GR_push_kick"
+   },
+   {
+    "n": 3,
+    "name": "Ride chorus",
+    "bpm": 76,
+    "window_ms": 45,
+    "target_bonus": 1.5,
+    "bars": 8,
+    "window_end_ms": 30,
+    "pattern_id": "GR_ride_chorus"
+   },
+   {
+    "n": 4,
+    "name": "Sixteenth hats",
+    "bpm": 72,
+    "window_ms": 40,
+    "target_bonus": 1.5,
+    "bars": 8,
+    "window_end_ms": 25,
+    "pattern_id": "GR_sixteenth"
+   }
   ]
  },
  {
@@ -46,6 +277,44 @@
   "unlock_lesson": "D.02",
   "input": [
    "midi"
+  ],
+  "levels": [
+   {
+    "n": 1,
+    "name": "One beat",
+    "bpm": 76,
+    "window_ms": 60,
+    "target_bonus": 1.5,
+    "bars": 8,
+    "fill_id": "FL_beat4_snare"
+   },
+   {
+    "n": 2,
+    "name": "Two beats",
+    "bpm": 76,
+    "window_ms": 55,
+    "target_bonus": 1.5,
+    "bars": 8,
+    "fill_id": "FL_two_beat_toms"
+   },
+   {
+    "n": 3,
+    "name": "Full bar",
+    "bpm": 72,
+    "window_ms": 50,
+    "target_bonus": 1.5,
+    "bars": 8,
+    "fill_id": "FL_full_bar"
+   },
+   {
+    "n": 4,
+    "name": "In six",
+    "bpm": 58,
+    "window_ms": 50,
+    "target_bonus": 1.5,
+    "bars": 8,
+    "fill_id": "FL_six_eight"
+   }
   ]
  },
  {
@@ -55,6 +324,73 @@
   "unlock_lesson": "R.08",
   "input": [
    "midi"
+  ],
+  "levels": [
+   {
+    "n": 1,
+    "name": "Three steps",
+    "bpm": 70,
+    "window_ms": 70,
+    "target_bonus": 1.5,
+    "bars": 8,
+    "pattern": {
+     "meter": "4/4",
+     "subdivision": 8,
+     "bars": 4,
+     "lanes": {
+      "snare": "ggggggggggggggggxxxxxxxxXXXXXXXX"
+     }
+    }
+   },
+   {
+    "n": 2,
+    "name": "Accent and ghost",
+    "bpm": 76,
+    "window_ms": 60,
+    "target_bonus": 1.5,
+    "bars": 8,
+    "pattern": {
+     "meter": "4/4",
+     "subdivision": 8,
+     "bars": 2,
+     "lanes": {
+      "snare": "XgxgXgxgXggXggXg"
+     }
+    }
+   },
+   {
+    "n": 3,
+    "name": "Backbeat pocket",
+    "bpm": 76,
+    "window_ms": 50,
+    "target_bonus": 1.5,
+    "bars": 8,
+    "pattern": {
+     "meter": "4/4",
+     "subdivision": 16,
+     "bars": 1,
+     "lanes": {
+      "snare": "....X..g.g..X..g",
+      "kick": "x.........x....."
+     }
+    }
+   },
+   {
+    "n": 4,
+    "name": "Swell and fall",
+    "bpm": 72,
+    "window_ms": 45,
+    "target_bonus": 1.5,
+    "bars": 8,
+    "pattern": {
+     "meter": "4/4",
+     "subdivision": 16,
+     "bars": 2,
+     "lanes": {
+      "snare": "ggggggggxxxxxxxxXXXXXXXXxxxxgggg"
+     }
+    }
+   }
   ]
  },
  {
@@ -64,6 +400,36 @@
   "unlock_lesson": "W.03",
   "input": [
    "midi"
+  ],
+  "levels": [
+   {
+    "n": 1,
+    "name": "Kick and backbeat",
+    "bpm": null,
+    "window_ms": 60,
+    "target_bonus": 1.5,
+    "voices": [
+     "kick",
+     "snare",
+     "rim"
+    ]
+   },
+   {
+    "n": 2,
+    "name": "Whole kit",
+    "bpm": null,
+    "window_ms": 50,
+    "target_bonus": 1.5,
+    "voices": null
+   },
+   {
+    "n": 3,
+    "name": "Tight",
+    "bpm": null,
+    "window_ms": 35,
+    "target_bonus": 1.5,
+    "voices": null
+   }
   ]
  }
 ]

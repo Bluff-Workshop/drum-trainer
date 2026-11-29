@@ -19,5 +19,7 @@ Short rounds (1–3 minutes). Our own names, art and rules; nothing copied from 
 - MIDI and mic scores are kept apart. Personal bests only.
 - Levels are data (tempo, window, gap bars, pattern), added to `games.json` in G1.
 
+Built (provisional until played on the kit): each beat is worth 100, shared by its notes; closeness runs from 2.0 dead on to 1.0 at the edge of the level's window; a miss or an extra hit resets the combo; the three-star target is every note at 1.5 closeness. Tap windows are 1.5× wider. Song Run plays the generic groove suggested for each section of the form saved on the song page.
+
 ## Milestones
 G1: Pocket, Vanishing Click, Pad Echo (after M5). G2: Groove Lock, Fill and Land, Soft to Loud, Song Run (after M8).
