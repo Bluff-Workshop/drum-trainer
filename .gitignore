@@ -1,5 +1,7 @@
 node_modules/
 web/dist/
+web/public/catalog/
+web/public/content/
 __pycache__/
 *.csv
 setlist.json
