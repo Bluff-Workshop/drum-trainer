@@ -6,7 +6,7 @@ import { playNotes, playing } from '../playback';
 import { useStore } from '../store';
 
 /** A drum grid, one table per bar so it stays readable on the cover screen. */
-export function Grid({ p, highlight }: { p: Pattern; highlight?: number }) {
+export function Grid({ p, highlight, playhead }: { p: Pattern; highlight?: number; playhead?: number }) {
   const per = slotsPerBar(p.meter, p.subdivision), perBeat = per / beatsPerBar(p.meter), names = countNames(p.meter, p.subdivision);
   const rows = Object.keys(p.lanes).sort((a, b) => VOICE_ORDER.indexOf(a) - VOICE_ORDER.indexOf(b));
   return (
@@ -15,7 +15,7 @@ export function Grid({ p, highlight }: { p: Pattern; highlight?: number }) {
         <table class="grid">
           <tbody>
             {rows.map(v => <tr><th scope="row">{VOICE_NAMES[v]}</th>{[...p.lanes[v].slice(bar * per, (bar + 1) * per)].map((c, i) =>
-              <td class={(i % perBeat === 0 ? 'beat ' : '') + (i === highlight ? 'hi ' : '') + (c === '.' ? '' : 'hit ' + (c === 'g' ? 'ghost' : c === 'X' ? 'accent' : ''))}>{c === '.' ? '' : c}</td>)}</tr>)}
+              <td class={(i % perBeat === 0 ? 'beat ' : '') + (i === highlight || bar * per + i === playhead ? 'hi ' : '') + (c === '.' ? '' : 'hit ' + (c === 'g' ? 'ghost' : c === 'X' ? 'accent' : ''))}>{c === '.' ? '' : c}</td>)}</tr>)}
             <tr class="counts"><th />{names.map((n, i) => <td class={i % perBeat === 0 ? 'beat' : ''}>{highlight === undefined ? n : i === highlight ? '?' : ''}</td>)}</tr>
           </tbody>
         </table>

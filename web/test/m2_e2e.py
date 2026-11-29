@@ -13,7 +13,7 @@ with sync_playwright() as p:
         assert page.evaluate('document.documentElement.scrollWidth') <= width
     page.evaluate('window.__dtCal = null')
     page.locator('div.row:has-text("E-kit") >> button:has-text("Calibrate")').click()
-    page.wait_for_function('window.__dtCal')
+    page.wait_for_function('() => window.__dtCal')
     page.evaluate('window.__dtCal.forEach(t => window.__dtHit({source: "midi", voice: "snare", velocity: 90, t: t + 0.025}))')
     page.wait_for_selector('text=Saved: offset 25 ms', timeout=30000)
     page.reload(); page.wait_for_selector('text=Offset 25 ms')
