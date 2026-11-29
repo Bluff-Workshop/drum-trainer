@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drum Trainer: feasibility test</title>
+<style>
+  body{font:16px/1.4 system-ui,sans-serif;margin:0;padding:16px;background:#111;color:#eee;max-width:720px}
+  h1{font-size:1.3rem} h2{font-size:1.1rem;margin:0 0 8px}
+  section{background:#1c1c1c;border-radius:12px;padding:14px;margin:12px 0}
+  button,select,input{font:inherit;padding:10px 14px;border-radius:8px;border:1px solid #555;background:#2a2a2a;color:#eee;margin:4px 4px 4px 0}
+  pre{white-space:pre-wrap;font-size:.85rem;background:#000;padding:8px;border-radius:8px;max-height:220px;overflow:auto}
+</style>
+</head>
+<body>
+<h1>Feasibility test (M0)</h1>
+<p>Wear headphones for the timing tests.</p>
+
+<section>
+  <h2>1. E-kit over USB</h2>
+  <button id="midiBtn">Connect MIDI</button> <span id="midiState">not connected</span>
+  <p>Hit every pad, rim, cymbal zone and the hi-hat pedal. Name it below, then hit it.</p>
+  <select id="voice"></select> <button id="learn">Learn next hit</button>
+  <pre id="midiLog"></pre>
+</section>
+
+<section>
+  <h2>2. Timing against the click</h2>
+  <label>BPM <input id="bpm" type="number" value="80" min="40" max="200" style="width:5em"></label>
+  <label>Notes per beat <select id="div"><option>1</option><option selected>2</option><option>4</option></select></label><br>
+  <button data-run="midi">Run with e-kit</button>
+  <button data-run="mic">Run with practice pad (mic)</button>
+  <p id="runState">4-beat count-in, then 32 beats.</p>
+  <label>Pad mic threshold <input id="thresh" type="range" min="0.02" max="0.6" step="0.01" value="0.12"></label>
+</section>
+
+<section>
+  <h2>Results</h2>
+  <button id="copy">Copy results</button>
+  <pre id="out">{}</pre>
+</section>
+
+<script>
+const VOICES = ['kick','snare','rim','hh_closed','hh_open','hh_pedal','tom_high','tom_mid','tom_floor','crash','ride','ride_bell'];
+const $ = id => document.getElementById(id);
+const results = { ua: navigator.userAgent, midiInputs: [], map: {}, runs: [] };
+const show = () => $('out').textContent = JSON.stringify(results, null, 1);
+VOICES.forEach(v => $('voice').add(new Option(v)));
+
+let learning = null, run = null, logLines = [];
+function onMidi(e) {
+  const [status, note, vel] = e.data;
+  const cmd = status & 0xf0;
+  if (cmd !== 0x90 && cmd !== 0xb0) return;
+  if (cmd === 0x90 && vel === 0) return;
+  logLines.unshift(`${cmd === 0x90 ? 'note' : 'cc'} ${note}  value ${vel}  ch ${(status & 15) + 1}`);
+  logLines = logLines.slice(0, 40);
+  $('midiLog').textContent = logLines.join('\n');
+  if (cmd !== 0x90) return;
+  if (learning) {
+    const notes = results.map[learning] ||= [];
+    if (!notes.includes(note)) notes.push(note);
+    learning = null; $('learn').textContent = 'Learn next hit'; show();
+  }
+  if (run?.kind === 'midi') run.hits.push({ perf: e.timeStamp, vel, note });
+}
+
+$('midiBtn').onclick = async () => {
+  if (!navigator.requestMIDIAccess) return $('midiState').textContent = 'Web MIDI not available in this browser';
+  try {
+    const access = await navigator.requestMIDIAccess();
+    const wire = () => {
+      const inputs = [...access.inputs.values()];
+      inputs.forEach(i => i.onmidimessage = onMidi);
+      results.midiInputs = inputs.map(i => `${i.manufacturer || ''} ${i.name}`.trim());
+      $('midiState').textContent = inputs.length ? results.midiInputs.join(', ') : 'allowed, but no device found';
+      show();
+    };
+    access.onstatechange = wire; wire();
+  } catch (err) { $('midiState').textContent = 'blocked: ' + err.message; }
+};
+$('learn').onclick = () => { learning = $('voice').value; $('learn').textContent = 'Hit it now…'; };
+
+let ctx, micReady;
+async function audio() {
+  ctx ||= new AudioContext({ latencyHint: 'interactive' });
+  await ctx.resume();
+}
+async function mic() {
+  if (micReady) return;
+  const stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } });
+  // Peak-threshold onset detector with a 60 ms hold-off; enough to measure, not the final grader.
+  const code = `registerProcessor('onset', class extends AudioWorkletProcessor {
+    constructor(){super();this.hold=0;this.th=0.12;this.port.onmessage=e=>this.th=e.data}
+    process(inputs){const x=inputs[0][0];if(!x)return true;
+      for(let i=0;i<x.length;i++){const f=currentFrame+i;
+        if(Math.abs(x[i])>this.th&&f>this.hold){this.port.postMessage(f/sampleRate);this.hold=f+sampleRate*0.06}}
+      return true}})`;
+  await ctx.audioWorklet.addModule(URL.createObjectURL(new Blob([code], { type: 'text/javascript' })));
+  const node = new AudioWorkletNode(ctx, 'onset');
+  node.port.onmessage = e => { if (run?.kind === 'mic') run.hits.push({ t: e.data }); };
+  ctx.createMediaStreamSource(stream).connect(node);
+  const mute = ctx.createGain(); mute.gain.value = 0; node.connect(mute).connect(ctx.destination);
+  const send = () => node.port.postMessage(+$('thresh').value);
+  $('thresh').oninput = send; send(); micReady = true;
+}
+function click(t, accent) {
+  const o = ctx.createOscillator(), g = ctx.createGain();
+  o.frequency.value = accent ? 2600 : 2000;
+  g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(0.6, t + 0.002); g.gain.linearRampToValueAtTime(0, t + 0.008);
+  o.connect(g).connect(ctx.destination); o.start(t); o.stop(t + 0.01);
+}
+async function start(kind) {
+  if (run) return;
+  run = { kind, hits: [] };
+  try { await audio(); if (kind === 'mic') await mic(); }
+  catch (err) { run = null; return $('runState').textContent = 'Could not start: ' + err.message; }
+  const bpm = Math.min(200, Math.max(40, +$('bpm').value || 80)), div = +$('div').value, beat = 60 / bpm;
+  const t0 = ctx.currentTime + 0.3, total = 36;
+  let next = 0;
+  // Look-ahead scheduler: the timer only tops up the queue; the audio clock sets click times.
+  const pump = () => { while (next < total && t0 + next * beat < ctx.currentTime + 0.2) { click(t0 + next * beat, next % 4 === 0); next++; } };
+  pump(); const timer = setInterval(pump, 50);
+  $('runState').textContent = 'Playing…';
+  setTimeout(() => { clearInterval(timer); finish(bpm, div, t0 + 4 * beat, beat); }, (0.3 + total * beat + 0.5) * 1000);
+}
+function finish(bpm, div, first, beat) {
+  const slot = beat / div, n = 32 * div;
+  const ts = ctx.getOutputTimestamp();
+  // MIDI events use the performance clock; convert to the context time being heard at that moment.
+  const times = run.hits.map(h => h.t ?? ts.contextTime + (h.perf - ts.performanceTime) / 1000);
+  const best = new Map();
+  for (const t of times) {
+    const k = Math.round((t - first) / slot);
+    if (k < 0 || k >= n) continue;
+    const off = (t - first - k * slot) * 1000;
+    if (!best.has(k) || Math.abs(off) < Math.abs(best.get(k))) best.set(k, off);
+  }
+  const offs = [...best.values()].sort((a, b) => a - b);
+  const median = offs.length ? offs[offs.length >> 1] : null;
+  const spread = offs.length ? offs.reduce((s, o) => s + Math.abs(o - median), 0) / offs.length : null;
+  const r = { kind: run.kind, bpm, perBeat: div, slots: n, matched: offs.length, rawHits: times.length,
+    medianOffsetMs: median && +median.toFixed(1), meanAbsDevMs: spread && +spread.toFixed(1),
+    outputLatencyMs: +(((ctx.outputLatency || 0) + ctx.baseLatency) * 1000).toFixed(1) };
+  results.runs.push(r); run = null; show();
+  $('runState').textContent = offs.length ? `Matched ${r.matched}/${n}. Offset ${r.medianOffsetMs} ms, spread ${r.meanAbsDevMs} ms.` : 'No hits matched.';
+}
+document.querySelectorAll('[data-run]').forEach(b => b.onclick = () => start(b.dataset.run));
+$('copy').onclick = () => navigator.clipboard.writeText($('out').textContent);
+show();
+</script>
+</body>
+</html>

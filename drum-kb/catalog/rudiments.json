@@ -1,0 +1,86 @@
+[
+ {
+  "id": "RU_single_stroke",
+  "name": "Single stroke roll",
+  "sticking": "RLRL RLRL",
+  "subdivision": 16
+ },
+ {
+  "id": "RU_double_stroke",
+  "name": "Double stroke open roll",
+  "sticking": "RRLL RRLL",
+  "subdivision": 16
+ },
+ {
+  "id": "RU_paradiddle",
+  "name": "Single paradiddle",
+  "sticking": ">RLRR >LRLL",
+  "subdivision": 16
+ },
+ {
+  "id": "RU_double_paradiddle",
+  "name": "Double paradiddle",
+  "sticking": ">RLRLRR >LRLRLL",
+  "subdivision": 12
+ },
+ {
+  "id": "RU_paradiddle_diddle",
+  "name": "Paradiddle-diddle",
+  "sticking": ">RLRRLL >RLRRLL",
+  "subdivision": 12
+ },
+ {
+  "id": "RU_five_stroke",
+  "name": "Five stroke roll",
+  "sticking": "RRLL>R LLRR>L",
+  "subdivision": 16
+ },
+ {
+  "id": "RU_six_stroke",
+  "name": "Six stroke roll",
+  "sticking": ">RLLRR>L >RLLRR>L",
+  "subdivision": 12
+ },
+ {
+  "id": "RU_seven_stroke",
+  "name": "Seven stroke roll",
+  "sticking": "RRLLRR>L LLRRLL>R",
+  "subdivision": 16
+ },
+ {
+  "id": "RU_flam",
+  "name": "Flam",
+  "sticking": "lR rL lR rL",
+  "subdivision": 4
+ },
+ {
+  "id": "RU_flam_tap",
+  "name": "Flam tap",
+  "sticking": "lRR rLL lRR rLL",
+  "subdivision": 8
+ },
+ {
+  "id": "RU_flam_accent",
+  "name": "Flam accent",
+  "sticking": "lRLR rLRL",
+  "subdivision": 12
+ },
+ {
+  "id": "RU_flam_paradiddle",
+  "name": "Flam paradiddle",
+  "sticking": "lRLRR rLRLL",
+  "subdivision": 16
+ },
+ {
+  "id": "RU_drag",
+  "name": "Drag",
+  "sticking": "llR rrL llR rrL",
+  "subdivision": 4
+ },
+ {
+  "id": "RU_single_drag_tap",
+  "name": "Single drag tap",
+  "sticking": "llR>L rrL>R",
+  "subdivision": 8
+ }
+]
