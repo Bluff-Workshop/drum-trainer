@@ -188,8 +188,8 @@ LESSONS = [
 ]
 
 QUIZZES = [
-    {"id": "Q_voices", "lesson": "F.03", "type": "generated", "prompt": "Which drum or cymbal is this?", "params": {"voices": list(VOICES)}},
-    {"id": "Q_counting", "lesson": "F.04", "type": "generated", "prompt": "Where in the count does this hit land?", "params": {"subdivisions": [8, 12, 16], "meters": ["4/4", "3/4", "6/8"]}},
+    {"id": "Q_voices", "lesson": "F.03", "type": "generated", "prompt": "Read the grid.", "params": {"voices": list(VOICES)}},
+    {"id": "Q_counting", "lesson": "F.04", "type": "generated", "prompt": "Which count is highlighted?", "params": {"subdivisions": [8, 12, 16], "meters": ["4/4", "3/4", "6/8"]}},
     {"id": "Q_dynamics", "lesson": "W.01", "type": "generated", "prompt": "What should the kit be doing in this section?", "params": {"sections": ["Intro", "Verse", "Pre-Chorus", "Chorus", "Bridge", "Tag"]}},
 ]
 

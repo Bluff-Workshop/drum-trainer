@@ -76,3 +76,18 @@ ul.list li.sel a { color:var(--accent); }
 .big { text-align:center; min-width:110px; } .big b { display:block; font-size:52px; line-height:1; font-variant-numeric:tabular-nums; } .big span { color:var(--muted); font-size:13px; }
 .metro .beats { display:flex; justify-content:center; gap:18px; margin:8px 0; }
 .light { width:22px; height:22px; border-radius:50%; background:var(--line); } .light.acc { outline:2px solid var(--accent); outline-offset:2px; } .light.on { background:var(--ok); } .light.acc.on { background:var(--accent); }
+
+.grids { display:flex; flex-direction:column; gap:8px; overflow-x:auto; margin:6px 0; }
+table.grid { table-layout:fixed; width:100%; border-collapse:collapse; margin:0; font-size:13px; }
+table.grid th { width:5.6em; font-weight:500; font-size:12px; padding:2px 4px 2px 0; border:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+table.grid td { text-align:center; padding:3px 0; border:1px solid var(--line); font-weight:700; }
+table.grid td.beat { border-left:2px solid var(--muted); }
+table.grid td.hit { background:rgb(var(--accent-rgb) / var(--wash)); } table.grid td.accent { background:var(--accent); color:var(--on-accent); } table.grid td.ghost { color:var(--muted); font-weight:400; }
+table.grid td.hi { outline:3px solid var(--accent); outline-offset:-2px; }
+table.grid tr.counts td { border:0; color:var(--muted); font-weight:500; }
+.embed { margin:12px 0; } figcaption small { font-weight:400; }
+.sticking { display:flex; flex-wrap:wrap; gap:10px; margin:8px 0; } .sticking span { display:flex; gap:3px; }
+.sticking b { min-width:24px; text-align:center; background:var(--card2); border-radius:6px; padding:6px 3px; font-size:18px; } .sticking b.accent { background:var(--accent); color:var(--on-accent); } .sticking b.grace { font-size:13px; font-weight:500; color:var(--muted); min-width:16px; }
+.md h3 { color:var(--ink); text-transform:none; letter-spacing:0; font-size:17px; margin:18px 0 6px; }
+.sticon { display:inline-block; width:1.5em; font-style:normal; text-align:center; }
+.path > * { min-width:0; } table.grid th { width:4.8em; } table.grid td { overflow:hidden; font-size:12px; padding-left:0; padding-right:0; }
