@@ -29,7 +29,9 @@ Foldable: under 600 px single pane with bottom nav; 600 px and up two panes with
 
 **Calibration.** 16 hits on the click per input route and posture; the median offset is subtracted. Required before timed grading.
 
-**Monitoring.** The player hears the kit from its module. The phone click must reach the same headphones (for example through the module's aux input); calibration covers that path.
+**Monitoring.** The player hears the kit from its module (Alesis Strike Pro). The phone click must reach the same headphones through the module's 3.5 mm Aux In; calibration covers that path.
+
+**Wiring (to confirm in M0).** The kit's USB cable takes the phone's only USB-C port and the phone has no headphone jack, so expect to need a USB-C hub or adapter that gives USB for the kit and a 3.5 mm audio out for the click. Pad mapping is learned; no Strike note map is assumed.
 
 ## 5. Progress rules
 Same as guitar-trainer unless noted:
